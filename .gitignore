@@ -1,0 +1,13 @@
+node_modules/
+atf_data.json
+gz_data.json
+compose_data.json
+steering_wheel_data.json
+gz_micro_amps_data.json
+dbakuten_car_catalog.json
+eton_car_specific.json
+axton_car_specific.json
+missing_at_dbakuten.json
+missing_products_to_add.json
+*.cjs
+*.mjs
