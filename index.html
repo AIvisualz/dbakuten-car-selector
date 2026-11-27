@@ -11,22 +11,25 @@
     :root {
       --primary: #ff5500;
       --primary-hover: #e04b00;
-      --bg: #0f1115;
-      --surface: #181b21;
-      --surface-border: #2a2f3a;
-      --text: #f0f2f5;
-      --text-muted: #8e98a8;
-      --badge-atf: #00bcd4;
-      --badge-eton: #2196f3;
-      --badge-axton: #ff9800;
-      --badge-gz: #ffeb3b;
-      --success: #10b981;
+      --bg: #ffffff;
+      --bg-page: #f8fafc;
+      --surface: #ffffff;
+      --surface-border: #e2e8f0;
+      --surface-border-hover: #cbd5e1;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --text-subtle: #94a3b8;
+      --badge-atf: #0891b2;
+      --badge-eton: #2563eb;
+      --badge-axton: #ea580c;
+      --badge-gz: #ca8a04;
+      --success: #16a34a;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
+      background: var(--bg-page);
       color: var(--text);
       line-height: 1.5;
       padding: 24px 16px;
@@ -41,30 +44,31 @@
     /* Header */
     .header {
       text-align: center;
-      margin-bottom: 32px;
-      padding: 20px 0;
+      margin-bottom: 28px;
+      padding: 10px 0;
     }
     .header-logo {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 6px;
       font-weight: 800;
       font-size: 26px;
       letter-spacing: -0.5px;
-      color: #fff;
-      margin-bottom: 12px;
+      color: #0f172a;
+      margin-bottom: 10px;
     }
     .header-logo span { color: var(--primary); }
     .header h1 {
       font-size: 32px;
       font-weight: 800;
       letter-spacing: -0.5px;
-      margin-bottom: 10px;
+      color: #0f172a;
+      margin-bottom: 8px;
     }
     .header p {
       color: var(--text-muted);
       font-size: 16px;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
     }
 
@@ -74,12 +78,12 @@
       border: 1px solid var(--surface-border);
       border-radius: 16px;
       padding: 24px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
-      margin-bottom: 32px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+      margin-bottom: 28px;
     }
     .selectors-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(4, 1fr);
       gap: 16px;
       margin-bottom: 20px;
     }
@@ -89,9 +93,9 @@
       gap: 6px;
     }
     .field-group label {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      color: #475569;
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
@@ -100,12 +104,12 @@
     }
     select, input[type="text"] {
       width: 100%;
-      background: #11141a;
+      background: #ffffff;
       border: 1px solid var(--surface-border);
-      color: #fff;
-      padding: 14px 16px;
+      color: var(--text);
+      padding: 13px 14px;
       border-radius: 10px;
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 500;
       outline: none;
       transition: all 0.2s ease;
@@ -114,20 +118,22 @@
     }
     select:focus, input[type="text"]:focus {
       border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(255, 85, 0, 0.2);
+      box-shadow: 0 0 0 3px rgba(255, 85, 0, 0.15);
     }
     select:disabled {
-      opacity: 0.4;
+      background: #f1f5f9;
+      color: #94a3b8;
       cursor: not-allowed;
+      border-color: #e2e8f0;
     }
     .select-arrow {
       position: absolute;
-      right: 16px;
+      right: 14px;
       top: 50%;
       transform: translateY(-50%);
       pointer-events: none;
       color: var(--text-muted);
-      font-size: 12px;
+      font-size: 11px;
     }
 
     /* Search bar */
@@ -153,10 +159,10 @@
       padding-left: 42px;
     }
     .reset-btn {
-      background: transparent;
+      background: #f1f5f9;
       border: 1px solid var(--surface-border);
-      color: var(--text-muted);
-      padding: 12px 18px;
+      color: #475569;
+      padding: 12px 20px;
       border-radius: 10px;
       cursor: pointer;
       font-weight: 600;
@@ -164,8 +170,8 @@
       transition: 0.2s;
     }
     .reset-btn:hover {
-      background: #222630;
-      color: #fff;
+      background: #e2e8f0;
+      color: #0f172a;
     }
 
     /* Category Filter Tabs */
@@ -173,13 +179,13 @@
       display: flex;
       gap: 8px;
       overflow-x: auto;
-      padding-bottom: 8px;
+      padding-bottom: 4px;
       margin-bottom: 24px;
     }
     .tab-btn {
-      background: var(--surface);
+      background: #ffffff;
       border: 1px solid var(--surface-border);
-      color: var(--text-muted);
+      color: #475569;
       padding: 10px 18px;
       border-radius: 30px;
       font-size: 14px;
@@ -192,25 +198,30 @@
       gap: 6px;
     }
     .tab-btn:hover {
-      color: #fff;
-      border-color: #434c5e;
+      color: var(--primary);
+      border-color: #cbd5e1;
     }
     .tab-btn.active {
       background: var(--primary);
-      color: #fff;
+      color: #ffffff;
       border-color: var(--primary);
+      box-shadow: 0 4px 10px rgba(255, 85, 0, 0.2);
     }
     .tab-count {
       font-size: 11px;
-      background: rgba(0,0,0,0.25);
+      background: rgba(0,0,0,0.1);
       padding: 2px 7px;
       border-radius: 10px;
+    }
+    .tab-btn.active .tab-count {
+      background: rgba(255,255,255,0.25);
     }
 
     /* Selected car header */
     .current-car-box {
-      background: linear-gradient(135deg, #1c202a, #13171e);
-      border: 1px solid #ff550040;
+      background: #ffffff;
+      border: 1px solid #fed7aa;
+      border-left: 4px solid var(--primary);
       border-radius: 12px;
       padding: 16px 20px;
       display: flex;
@@ -219,11 +230,12 @@
       margin-bottom: 24px;
       flex-wrap: wrap;
       gap: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
     }
     .car-info h2 {
       font-size: 20px;
       font-weight: 700;
-      color: #fff;
+      color: #0f172a;
       display: flex;
       align-items: center;
       gap: 8px;
@@ -231,13 +243,15 @@
     .car-info p {
       color: var(--text-muted);
       font-size: 14px;
+      margin-top: 2px;
     }
     .car-badge {
-      background: #ff550020;
+      background: #fff7ed;
       color: var(--primary);
-      padding: 4px 10px;
-      border-radius: 6px;
-      font-size: 12px;
+      border: 1px solid #ffedd5;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 13px;
       font-weight: 700;
     }
 
@@ -248,27 +262,29 @@
       gap: 20px;
     }
     .product-card {
-      background: var(--surface);
+      background: #ffffff;
       border: 1px solid var(--surface-border);
       border-radius: 14px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
     }
     .product-card:hover {
       transform: translateY(-3px);
-      border-color: #4a5468;
-      box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+      border-color: #cbd5e1;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
     }
     .product-img-wrap {
       height: 180px;
-      background: #11141a;
+      background: #f8fafc;
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 16px;
       position: relative;
+      border-bottom: 1px solid #f1f5f9;
     }
     .product-img-wrap img {
       max-height: 100%;
@@ -286,10 +302,10 @@
       border-radius: 6px;
       letter-spacing: 0.5px;
     }
-    .brand-match { background: #00bcd425; color: var(--badge-atf); border: 1px solid #00bcd450; }
-    .brand-eton { background: #2196f325; color: var(--badge-eton); border: 1px solid #2196f350; }
-    .brand-axton { background: #ff980025; color: var(--badge-axton); border: 1px solid #ff980050; }
-    .brand-gz { background: #ffeb3b25; color: var(--badge-gz); border: 1px solid #ffeb3b50; }
+    .brand-match { background: #e0f2fe; color: var(--badge-atf); border: 1px solid #bae6fd; }
+    .brand-eton { background: #eff6ff; color: var(--badge-eton); border: 1px solid #dbeafe; }
+    .brand-axton { background: #fff7ed; color: var(--badge-axton); border: 1px solid #ffedd5; }
+    .brand-gz { background: #fefce8; color: var(--badge-gz); border: 1px solid #fef08a; }
 
     .product-body {
       padding: 18px;
@@ -299,8 +315,8 @@
     }
     .product-pos {
       font-size: 12px;
-      font-weight: 600;
-      color: var(--text-muted);
+      font-weight: 700;
+      color: #64748b;
       text-transform: uppercase;
       margin-bottom: 6px;
       display: flex;
@@ -310,9 +326,9 @@
     .product-name {
       font-size: 16px;
       font-weight: 700;
-      color: #fff;
-      margin-bottom: 8px;
-      line-height: 1.3;
+      color: #0f172a;
+      margin-bottom: 6px;
+      line-height: 1.35;
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
@@ -321,20 +337,21 @@
     .product-sku {
       font-size: 12px;
       font-family: monospace;
-      color: #717d91;
-      margin-bottom: 12px;
+      color: #94a3b8;
+      margin-bottom: 10px;
     }
     .product-notes {
-      font-size: 12px;
-      color: var(--text-muted);
+      font-size: 13px;
+      color: #64748b;
       margin-bottom: 16px;
       flex: 1;
+      line-height: 1.4;
     }
     .product-footer {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-top: 1px solid var(--surface-border);
+      border-top: 1px solid #f1f5f9;
       padding-top: 14px;
       margin-top: auto;
     }
@@ -345,7 +362,7 @@
     .price-val {
       font-size: 19px;
       font-weight: 800;
-      color: #fff;
+      color: #0f172a;
     }
     .stock-indicator {
       font-size: 11px;
@@ -355,47 +372,51 @@
       gap: 4px;
     }
     .stock-in { color: var(--success); }
-    .stock-out { color: #f59e0b; }
+    .stock-out { color: #d97706; }
 
     .buy-btn {
       background: var(--primary);
-      color: #fff;
+      color: #ffffff;
       text-decoration: none;
       font-size: 13px;
       font-weight: 700;
       padding: 10px 16px;
       border-radius: 8px;
-      transition: background 0.2s;
+      transition: background 0.2s, transform 0.1s;
       display: inline-flex;
       align-items: center;
       gap: 6px;
     }
     .buy-btn:hover {
       background: var(--primary-hover);
+      transform: translateY(-1px);
     }
 
     /* Empty state */
     .empty-state {
       text-align: center;
       padding: 60px 20px;
-      background: var(--surface);
+      background: #ffffff;
       border: 1px dashed var(--surface-border);
       border-radius: 16px;
       color: var(--text-muted);
     }
     .empty-state svg {
       margin-bottom: 16px;
-      color: #4b5563;
+      color: #94a3b8;
     }
     .empty-state h3 {
       font-size: 18px;
       font-weight: 700;
-      color: #fff;
+      color: #0f172a;
       margin-bottom: 6px;
     }
 
     /* Responsive */
-    @media (max-width: 768px) {
+    @media (max-width: 1024px) {
+      .selectors-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
       .header h1 { font-size: 24px; }
       .selectors-grid { grid-template-columns: 1fr; }
       .current-car-box { flex-direction: column; align-items: flex-start; }
@@ -411,10 +432,10 @@
         dBAkuten<span>.se</span>
       </div>
       <h1>Hitta rätt ljud till din bilmodell</h1>
-      <p>Välj ditt fordon nedan för att se modellanpassade högtalare, Plug & Play DSP-slutsteg och modellanpassade kablage från Match, Eton, Axton och Ground Zero.</p>
+      <p>Välj bilmärke, modell, generation och fabriksljudsystem för att se modellanpassade högtalare, Plug & Play DSP-slutsteg och kablage från Match, Eton, Axton och Ground Zero.</p>
     </header>
 
-    <!-- Selector Card -->
+    <!-- Selector Card (4 Steg) -->
     <div class="selector-card">
       <div class="selectors-grid">
         <div class="field-group">
@@ -446,12 +467,22 @@
             <span class="select-arrow">▼</span>
           </div>
         </div>
+
+        <div class="field-group">
+          <label>4. Fabriksljudsystem</label>
+          <div class="select-wrapper">
+            <select id="select-sound" disabled>
+              <option value="">-- Välj ljudsystem --</option>
+            </select>
+            <span class="select-arrow">▼</span>
+          </div>
+        </div>
       </div>
 
       <div class="search-row">
         <div class="search-input-wrap">
           <span class="search-icon">🔍</span>
-          <input type="text" id="free-search" placeholder="Eller snabbsök direkt (t.ex. BMW E90, Golf 7, Transporter T6, V70, Eton B100...)">
+          <input type="text" id="free-search" placeholder="Eller snabbsök direkt (t.ex. BMW E90, Golf 7, Peugeot 208, V70, Eton B100...)">
         </div>
         <button id="reset-btn" class="reset-btn">Återställ</button>
       </div>
@@ -461,7 +492,7 @@
     <div id="active-car-header" class="current-car-box" style="display: none;">
       <div class="car-info">
         <h2 id="active-car-title">BMW 3-serie</h2>
-        <p id="active-car-subtitle">E90/E91/E92/E93 (2005 - 2011) • Standardljud</p>
+        <p id="active-car-subtitle">E90/E91/E92/E93 (2005 - 2011) • Standard Soundsystem</p>
       </div>
       <div class="car-badge" id="active-car-badge">14 produkter passar</div>
     </div>
@@ -487,7 +518,7 @@
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"></path>
       </svg>
       <h3>Välj din bil i rullgardinerna ovan</h3>
-      <p>Välj bilmärke, modell och årsmodell för att visa alla kompatibla ljudprodukter som passar exakt i din bil.</p>
+      <p>Välj bilmärke, modell, årsmodell och fabriksljudsystem för att se alla exakta modellanpassade produkter som passar din bil.</p>
     </div>
 
   </div>
@@ -497,10 +528,10 @@
     let selectedMake = '';
     let selectedModel = '';
     let selectedGen = '';
+    let selectedSound = '';
     let currentCategory = 'all';
     let currentProductsList = [];
 
-    // Ladda katalogdata
     async function init() {
       try {
         const res = await fetch('dbakuten_car_catalog.min.json');
@@ -522,17 +553,21 @@
       }
     }
 
-    // Event listeners för selects
+    // 1. Bilmärke ändras
     document.getElementById('select-make').addEventListener('change', (e) => {
       selectedMake = e.target.value;
       selectedModel = '';
       selectedGen = '';
+      selectedSound = '';
       
       const selectModel = document.getElementById('select-model');
       const selectGen = document.getElementById('select-gen');
+      const selectSound = document.getElementById('select-sound');
       
       selectGen.innerHTML = '<option value="">-- Välj årsmodell --</option>';
       selectGen.disabled = true;
+      selectSound.innerHTML = '<option value="">-- Välj ljudsystem --</option>';
+      selectSound.disabled = true;
 
       if (!selectedMake) {
         selectModel.innerHTML = '<option value="">-- Välj modell först --</option>';
@@ -553,11 +588,17 @@
       hideResults();
     });
 
+    // 2. Modell ändras
     document.getElementById('select-model').addEventListener('change', (e) => {
       selectedModel = e.target.value;
       selectedGen = '';
+      selectedSound = '';
 
       const selectGen = document.getElementById('select-gen');
+      const selectSound = document.getElementById('select-sound');
+      selectSound.innerHTML = '<option value="">-- Välj ljudsystem --</option>';
+      selectSound.disabled = true;
+
       if (!selectedModel) {
         selectGen.innerHTML = '<option value="">-- Välj årsmodell --</option>';
         selectGen.disabled = true;
@@ -575,19 +616,57 @@
         selectGen.appendChild(opt);
       }
 
-      // Om det bara finns 1 generation, välj den automatiskt
+      // Om endast 1 generation finns, välj automatiskt
       if (gens.length === 1) {
         selectGen.value = gens[0];
         selectedGen = gens[0];
-        displayVehicleProducts();
+        populateSounds();
       } else {
         hideResults();
       }
     });
 
+    // 3. Årsmodell & generation ändras
     document.getElementById('select-gen').addEventListener('change', (e) => {
       selectedGen = e.target.value;
+      selectedSound = '';
       if (selectedGen) {
+        populateSounds();
+      } else {
+        document.getElementById('select-sound').disabled = true;
+        hideResults();
+      }
+    });
+
+    function populateSounds() {
+      const selectSound = document.getElementById('select-sound');
+      const soundsObj = catalog.tree[selectedMake][selectedModel][selectedGen] || {};
+      const sounds = Object.keys(soundsObj);
+
+      selectSound.disabled = false;
+      selectSound.innerHTML = '<option value="">-- Välj fabriksljudsystem --</option>';
+
+      for (const s of sounds) {
+        const opt = document.createElement('option');
+        opt.value = s;
+        opt.textContent = s;
+        selectSound.appendChild(opt);
+      }
+
+      // Om det bara finns 1 ljudsystem, välj det automatiskt och visa produkter direkt
+      if (sounds.length === 1) {
+        selectSound.value = sounds[0];
+        selectedSound = sounds[0];
+        displayVehicleProducts();
+      } else {
+        hideResults();
+      }
+    }
+
+    // 4. Ljudsystem ändras
+    document.getElementById('select-sound').addEventListener('change', (e) => {
+      selectedSound = e.target.value;
+      if (selectedSound) {
         displayVehicleProducts();
       } else {
         hideResults();
@@ -598,7 +677,7 @@
     document.getElementById('free-search').addEventListener('input', (e) => {
       const query = e.target.value.trim().toLowerCase();
       if (query.length < 2) {
-        if (selectedMake && selectedModel && selectedGen) {
+        if (selectedMake && selectedModel && selectedGen && selectedSound) {
           displayVehicleProducts();
         } else {
           hideResults();
@@ -614,10 +693,13 @@
       document.getElementById('select-model').disabled = true;
       document.getElementById('select-gen').innerHTML = '<option value="">-- Välj årsmodell --</option>';
       document.getElementById('select-gen').disabled = true;
+      document.getElementById('select-sound').innerHTML = '<option value="">-- Välj ljudsystem --</option>';
+      document.getElementById('select-sound').disabled = true;
       document.getElementById('free-search').value = '';
       selectedMake = '';
       selectedModel = '';
       selectedGen = '';
+      selectedSound = '';
       hideResults();
     });
 
@@ -632,18 +714,18 @@
     });
 
     function displayVehicleProducts() {
-      const genData = catalog.tree[selectedMake][selectedModel][selectedGen];
-      if (!genData) return;
+      const soundData = catalog.tree[selectedMake][selectedModel][selectedGen][selectedSound];
+      if (!soundData) return;
 
       document.getElementById('initial-placeholder').style.display = 'none';
       document.getElementById('active-car-header').style.display = 'flex';
       document.getElementById('category-tabs').style.display = 'flex';
 
       document.getElementById('active-car-title').textContent = `${selectedMake} ${selectedModel}`;
-      document.getElementById('active-car-subtitle').textContent = `${selectedGen} • ${genData.sound || 'Alla ljudsystem'}`;
-      document.getElementById('active-car-badge').textContent = `${genData.items.length} produkter passar`;
+      document.getElementById('active-car-subtitle').textContent = `${selectedGen} • ${selectedSound}`;
+      document.getElementById('active-car-badge').textContent = `${soundData.items.length} produkter passar`;
 
-      currentProductsList = genData.items.map(item => {
+      currentProductsList = soundData.items.map(item => {
         const prod = catalog.products[item.sku] || {};
         return {
           ...item,
@@ -659,7 +741,6 @@
       const results = [];
       const seenSkus = new Set();
 
-      // Sök bland produkter
       for (const [sku, p] of Object.entries(catalog.products)) {
         const haystack = `${p.name} ${sku} ${p.brand}`.toLowerCase();
         if (haystack.includes(query) && !seenSkus.has(sku)) {
@@ -725,7 +806,7 @@
       });
 
       if (filtered.length === 0) {
-        grid.innerHTML = '<div class="empty-state" style="grid-column: 1 / -1;"><h3>Inga produkter i denna kategori</h3><p>Det finns inga produkter listade under den valda fliken för denna bilmodell.</p></div>';
+        grid.innerHTML = '<div class="empty-state" style="grid-column: 1 / -1;"><h3>Inga produkter i denna kategori</h3><p>Det finns inga produkter listade under den valda fliken för denna bilmodell och detta ljudsystem.</p></div>';
         return;
       }
 
@@ -733,28 +814,24 @@
         const card = document.createElement('div');
         card.className = 'product-card';
 
-        // Varumärkesklass
         let brandClass = 'brand-match';
         const brandUpper = (item.brand || '').toUpperCase();
         if (brandUpper.includes('ETON')) brandClass = 'brand-eton';
         else if (brandUpper.includes('AXTON')) brandClass = 'brand-axton';
         else if (brandUpper.includes('GROUND ZERO') || brandUpper.includes('GZ')) brandClass = 'brand-gz';
 
-        // Pris & saldo
         const priceDisplay = item.price ? `${Number(item.price).toLocaleString('sv-SE')} kr` : 'Se pris i butik';
         const inStock = item.stock > 0;
         const stockDisplay = inStock
           ? `<span class="stock-indicator stock-in">● Finns i lager (${item.stock} st)</span>`
           : `<span class="stock-indicator stock-out">○ Beställningsvara</span>`;
 
-        // URL till dBAkuten
         const productUrl = item.url || (item.slug ? `https://dbakuten.se/sv/products/${item.slug}` : `https://dbakuten.se/sv/search?q=${encodeURIComponent(item.sku || item.name)}`);
         const btnText = item.in_store ? 'Köp hos dBAkuten ↗' : 'Sök i butiken ↗';
 
-        // Bild
         const imgTag = item.image_url
           ? `<img src="${item.image_url}" alt="${item.name}" loading="lazy" onerror="this.style.display='none'">`
-          : `<svg width="64" height="64" fill="none" stroke="#4b5563" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>`;
+          : `<svg width="56" height="56" fill="none" stroke="#94a3b8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>`;
 
         card.innerHTML = `
           <div class="product-img-wrap">
