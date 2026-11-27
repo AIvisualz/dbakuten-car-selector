@@ -826,8 +826,8 @@
           ? `<span class="stock-indicator stock-in">● Finns i lager (${item.stock} st)</span>`
           : `<span class="stock-indicator stock-out">○ Beställningsvara</span>`;
 
-        const productUrl = item.url || (item.slug ? `https://dbakuten.se/sv/products/${item.slug}` : `https://dbakuten.se/sv/search?q=${encodeURIComponent(item.sku || item.name)}`);
-        const btnText = item.in_store ? 'Köp hos dBAkuten ↗' : 'Sök i butiken ↗';
+        const productUrl = item.url || `https://dbakuten.se/sv/products/${item.slug}`;
+        const btnText = 'Köp hos dBAkuten ↗';
 
         const imgTag = item.image_url
           ? `<img src="${item.image_url}" alt="${item.name}" loading="lazy" onerror="this.style.display='none'">`

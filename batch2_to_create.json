@@ -1,0 +1,438 @@
+[
+  {
+    "catalogKey": "IK E8.1-SVC2 MK2",
+    "sku": "IK E8.1-SVC2 MK2",
+    "title": "HELIX IK E8.1-SVC2",
+    "srp": "2190.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6080/HELIX-IMPACT-IK-E8-1-SVC2-MK3.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6080/HELIX-IMPACT-IK-E8-1-DVC2-MK2-bottom.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6080/HELIX-IMPACT-IK-E8-1-SVC2-MK2-Terminal.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6080/HELIX-IMPACT-IK-E8-1-SVC2-MK2-enclosure.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204336899",
+    "category": "Subwoofers"
+  },
+  {
+    "catalogKey": "CWK BMW.FX-550CC",
+    "sku": "CWK BMW.FX-550C",
+    "title": "Helix Connect CWK BMW.FX-550C - BMW",
+    "srp": "179.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4678/CWK-BMW-FX-550CC.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204323912",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "NEXT V EIGHT DSP ULTIMATE",
+    "sku": "HELIX NEXT V EIGHT DSP ULTIMATE",
+    "title": "HELIX NEXT V EIGHT DSP ULTIMATE",
+    "srp": "13490.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5511/HELIX-NEXT-V-EIGHT-DSP-ULTIMATE2.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5511/HELIX-NEXT-V-EIGHT-DSP-ULTIMATE-Inputs.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5511/HELIX-NEXT-V-EIGHT-DSP-ULTIMATE-Outputs.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204315948",
+    "category": "DSP & Slutsteg"
+  },
+  {
+    "catalogKey": "Ci3 C100.2FM-S3",
+    "sku": "Ci3 C100.2FM-S3 MK2",
+    "title": "Helix Ci3 C100.2FM-S3 mk2 - 3Ohm",
+    "srp": "1990.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5562/HELIX-COMPOSE-Ci3-C100-2FM-S3-MK2-EISA2.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5562/HELIX-COMPOSE-Ci3-C100-2FM-S3-MK2-FlexConnect-Connection.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5562/CFMK100-UNI-1.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": null,
+    "category": "Övrigt"
+  },
+  {
+    "catalogKey": "PP-BMW 1.7RAM",
+    "sku": "PP-BMW 1.7RAM UP 8DSP",
+    "title": "MATCH PP-BMW 1.7RAM UP 8DSP",
+    "srp": "990.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4462/PP-BMW-1-7RAM-640-480-07-02-20.jpg"
+    ],
+    "brand": "MATCH",
+    "ean": "4057204653002",
+    "category": "Kablage & Adaptrar"
+  },
+  {
+    "catalogKey": "IK E10.1",
+    "sku": "IK E10.1-DVC2 MK2",
+    "title": "HELIX IK E10.1-DVC2 MK2",
+    "srp": "3190.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6056/HELIX-IMPACT-IK-E10-1-DVC2-MK2-Perspective.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6056/HELIX-IMPACT-IK-ES-10-1-DVC2-MK2-passive-terminal.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6056/HELIX-IMPACT-Subwoofer-ISM-Ready-Feature.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204336875",
+    "category": "Övrigt"
+  },
+  {
+    "catalogKey": "CFMK165 BMW.1 (FDM)",
+    "sku": "CFMK165 BMW.1",
+    "title": "HELIX CFMK165 BMW.1 - Bmw",
+    "srp": "790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4851/CFMK165-BMW-1.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4851/FlexMount165-CFMK165-BMW-1-FDM3.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204354480",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "CFMK100 BMW.4 (+FDM)",
+    "sku": "CFMK100 BMW.4",
+    "title": "Helix CFMK100 BMW.4  (BMW )",
+    "srp": "990.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5329/HELIX-CFMK100-BMW-4-2.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5329/HELIX-CFMK100-BMW-4-FDM.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204326234",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "IK EB6.1",
+    "sku": "IK EB6.1-SVC2",
+    "title": "HELIX IK EB6.1-SVC2",
+    "srp": "1990.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5313/HELIX-IMPACT-IK-EB6-1-SVC2-perspective-grille-16-01-2026.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5313/HELIX-IMPACT-IK-EB6-1-SVC2-Perspective-16-01-2025.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5313/HELIX-IMPACT-IK-EB6-1-SVC2-Terminal-pluggable-16-01-2025.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204336035",
+    "category": "Subwoofers"
+  },
+  {
+    "catalogKey": "CFMK165 FIAT.1 (FDM)",
+    "sku": "CFMK165 FIAT.1",
+    "title": "HELIX CFMK165 FIAT.1 -FIAT",
+    "srp": "790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4899/CFMK165-FIAT-1.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4899/FlexMount165-CFMK165-FIAT-1-FDM.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204354473",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "PP-UP 4DSP 3-Channel Out",
+    "sku": "UP 4DSP",
+    "title": "MATCH UP 4DSP",
+    "srp": "4490.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5655/MATCH-UP-4DSP-perspective-29-09-26.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5655/UP-4DSP-Back-connector-side.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5655/UP-4DSP-front-connector-side.jpg"
+    ],
+    "brand": "MATCH",
+    "ean": "4057204616830",
+    "category": "Kablage & Adaptrar"
+  },
+  {
+    "catalogKey": "CFMK165 VW.1 (FDM)",
+    "sku": "CFMK165 VW.1",
+    "title": "HELIX CFMK165 VW.1 - VAG",
+    "srp": "790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4667/CFMK165-VW-1.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4667/FlexMount165-CFMK165-VW-1.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204323882",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "CFMK165 FOR.4 (FDM)",
+    "sku": "CFMK165 FOR.4",
+    "title": "HELIX CFMK165 FOR.4",
+    "srp": "990.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5090/HELIX-CFMK165-FOR-4-FDM2.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204325459",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "CFMK165 FOR.2 (FDM)",
+    "sku": "CFMK165 FOR.2",
+    "title": "HELIX CFMK165 FOR.2  -Ford",
+    "srp": "790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5311/HELIX-CFMK165-FOR-2-FDM-2.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204325435",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "CFMK200 FOR.1 (FDM)",
+    "sku": "CFMK200 FOR.1",
+    "title": "HELIX CFMK200 FOR.1 - Ford",
+    "srp": "990.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5089/CFMK200-FOR-1.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204325473",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "Ci3 C165.2FM-S3",
+    "sku": "CI3 C165.2FM-S3 MK2",
+    "title": "Helix Ci3 C165.2FM-S3 MK2 - 3Ohm",
+    "srp": "1790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5678/HELIX-COMPOSE-Ci3-C165-2FM-S3-MK2-EISA4.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": null,
+    "category": "Övrigt"
+  },
+  {
+    "catalogKey": "IK ES10.1-DVC2",
+    "sku": "IK ES10.1-DVC2 MK2",
+    "title": "HELIX IK ES10.1-DVC2 MK2",
+    "srp": "2790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6061/HELIX-IMPACT-IK-ES10-1-DVC2-MK3.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6061/HELIX-IMPACT-IK-ES-10-1-DVC2-MK2-passive-terminal.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6061/HELIX-IMPACT-Subwoofer-ISM-Ready-Feature.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204336882",
+    "category": "Övrigt"
+  },
+  {
+    "catalogKey": "CFMK165 MB.3 (FDM)",
+    "sku": "CFMK165 MB.3",
+    "title": "Helix CFMK165 MB.3 (FDM)",
+    "srp": "790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5770/HELIX-CFMK165-MB-3-FDM-2.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5770/CFMK165-MB-3.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204354916",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "UP W8MB-S4 LHD",
+    "sku": "UP W8MB-S4",
+    "title": "MATCH UP W8MB-S4 LHD",
+    "srp": "4390.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/3/Product-2824/UP-W8MB-S4.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/3/Product-2824/UP-W8MB-S4-2.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/3/Product-2824/UP-W8MB-S4-3.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/3/Product-2824/UP-W8MB-S4-4.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/3/Product-2824/UP-W8MB-S4-5.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/3/Product-2824/UP-W8MB-S4-6.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/3/Product-2824/UP-W8MB-S4-7.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/3/Product-2824/UP-W8MB-S4-8.jpg"
+    ],
+    "brand": "MATCH",
+    "ean": "4057204631376",
+    "category": "Subwoofers"
+  },
+  {
+    "catalogKey": "CWK MB.FX-550CC",
+    "sku": "CWK MB.FX-550C",
+    "title": "Helix Connect CWK MB.FX-550C - Mercedes",
+    "srp": "179.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4677/CWK-MB-FX-550CC4-1.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204323899",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "CFMK165 MB.1 (FDM)",
+    "sku": "CFMK165 MB.1",
+    "title": "Helix CFMK165 MB.1 - Mercedes Benz",
+    "srp": "690.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4665/CFMK165-MB-1-.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4665/FlexMount165-CFMK165-MB-1.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204324049",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "BT HD STREAMER",
+    "sku": "HELIX BT HD STREAMER",
+    "title": "Helix BT HD Streamer",
+    "srp": "1490.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4950/100267040927-kopio6.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4950/BT-STREAMER-Front-Rendering-1280x1280px.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4950/BT-STREAMER-Input-Side-Rendering-1280x1280px.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4950/BT-STREAMER-Switch-Side-Rendering-1280x1280px.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4950/Nayttokuva-2024-3-18-kello-10.31.14.png"
+    ],
+    "brand": "HELIX",
+    "ean": null,
+    "category": "Övrigt"
+  },
+  {
+    "catalogKey": "MEC BT HD",
+    "sku": "MEC BT HD UP 8 DSP",
+    "title": "Match MEC BT HD – Match UP 8BMW, UP 8DSP sekä UP 6DSP",
+    "srp": "1490.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4364/BT-HD-dsp.jpeg"
+    ],
+    "brand": "MATCH",
+    "ean": "4057204652814",
+    "category": "Övrigt"
+  },
+  {
+    "catalogKey": "CFMK165 MB.2 (FDM)",
+    "sku": "CFMK165 MB.2",
+    "title": "Helix CFMK165 MB.2 - Mercedes-Benz",
+    "srp": "790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4903/CFMK165-MB-2-.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4903/FlexMount165-CFMK165-MB-2-FDM.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204354633",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "CFMK165 MB.7 (FDM)",
+    "sku": "CFMK165 MB.7",
+    "title": "HELIX CFMK165 MB.7",
+    "srp": "790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6168/HELIX-CFM165-MB-7FDM-2.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/7/Product-6168/HELIX-CFMK165-MB-7-FDM.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204327293",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "MEC ANALOG IN",
+    "sku": "MEC ANALOG IN - UP 8DSP",
+    "title": "Match MEC ANALOG IN - UP 8BMW / UP 8DSP / UP 6DSP",
+    "srp": "990.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4366/ANALOG.jpeg"
+    ],
+    "brand": "MATCH",
+    "ean": "4057204652876",
+    "category": "Övrigt"
+  },
+  {
+    "catalogKey": "CFMK200 POR.1 (FDM)",
+    "sku": "CFMK200 POR.1",
+    "title": "HELIX CFMK200 POR.1 - Porsche",
+    "srp": "1190.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4673/CFMK200-POR-1.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4673/FlexMount200-CFMK200-POR-1-1.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204323875",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "CWK POR.FX-550CC",
+    "sku": "CWK POR.FX-550C",
+    "title": "Helix Connect CWK POR.FX-550C - Porsche",
+    "srp": "179.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4680/CWK-POR-FX-550CC.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204323905",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "CFMK200 POR.7 (FDM)",
+    "sku": "CFMK200 POR.7",
+    "title": "CFMK200 POR.7 - Porsche",
+    "srp": "990.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4769/CFMK200-POR-7.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4769/FlexMount200-CFMK200-POR-7.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204324407",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "CFMK165 TOY.1 (FDM)",
+    "sku": "CFMK165 TOY.1",
+    "title": "HELIX CFMK165 TOY.1",
+    "srp": "790.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5087/CFMK165-TOY-1-2.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204325879",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "PP-TES 1.7B Highland",
+    "sku": "PP-TES .1.7B",
+    "title": "PP-TES 1.7B",
+    "srp": "1290.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4352/PP-TES-1-7B-tesla4.jpg"
+    ],
+    "brand": "MATCH",
+    "ean": "4057204652937",
+    "category": "Kablage & Adaptrar"
+  },
+  {
+    "catalogKey": "CFMK200 TES.1 (FDM)",
+    "sku": "CFMK200 TES.1",
+    "title": "HELIX CFMK200 TES.1 - Tesla Model 3",
+    "srp": "990.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4675/CFMK200-TES-1.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/5/Product-4675/FlexMount200-CFMK200-TES-1.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204324032",
+    "category": "Högtalare"
+  },
+  {
+    "catalogKey": "NEXT V TWO",
+    "sku": "HELIX NEXT V TWO",
+    "title": "HELIX NEXT V TWO",
+    "srp": "5490.00 SEK",
+    "images": [
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5534/HELIX-NEXT-V-TWO-25-07-2026.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5534/HELIX-NEXT-V-TWO-Front-25-07-2025.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5534/HELIX-NEXT-V-TWO-Inputs-25-07-2025.jpg",
+      "https://www.aigroup.se/assets/ProductCatalog/6/Product-5534/HELIX-NEXT-V-TWO-Outputs-25-07-2025.jpg"
+    ],
+    "brand": "HELIX",
+    "ean": "4057204315955",
+    "category": "DSP & Slutsteg"
+  }
+]

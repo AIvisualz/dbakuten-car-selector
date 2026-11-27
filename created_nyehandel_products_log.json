@@ -1,0 +1,719 @@
+[
+  {
+    "sku": "UP 6DSP MK2",
+    "id": 33077,
+    "slug": "match-up-6dsp-mk2",
+    "name": "MATCH UP 6DSP MK2"
+  },
+  {
+    "sku": "UP W8BMW-S",
+    "id": 33078,
+    "slug": "match-up-w8bmw-s",
+    "name": "Match UP W8BMW-S"
+  },
+  {
+    "sku": "UP C42BMW-FRT.1",
+    "id": 33079,
+    "slug": "match-up-c42bmw-frt1",
+    "name": "MATCH UP C42BMW-FRT.1"
+  },
+  {
+    "sku": "UP X4BMW-FRT.3",
+    "id": 33080,
+    "slug": "match-up-x4bmwfrt3",
+    "name": "MATCH UP X4BMW.FRT.3"
+  },
+  {
+    "sku": "Ci3 K100.2FM-S3 Mk2",
+    "id": 33081,
+    "slug": "helix-ci3-k1002fm-s3-mk2-3-ohm",
+    "name": "Helix Ci3 K100.2FM-S3 Mk2 - 3 Ohm"
+  },
+  {
+    "sku": "CFMK20 BMW.1",
+    "id": 33082,
+    "slug": "helix-cfmk20-bmw1-bmw-mini",
+    "name": "Helix CFMK20 BMW.1 ( BMW / MINI )"
+  },
+  {
+    "sku": "CFMK100 BMW.2",
+    "id": 33083,
+    "slug": "helix-cfmk100-bmw2-bmw",
+    "name": "Helix CFMK100 BMW.2 ( BMW )"
+  },
+  {
+    "sku": "CFMK100 BMW.1",
+    "id": 33084,
+    "slug": "helix-cfmk100-bmw1-bmw",
+    "name": "Helix CFMK100 BMW.1 ( BMW )"
+  },
+  {
+    "sku": "CONDUCTOR",
+    "id": 33085,
+    "slug": "helix-conductor-1",
+    "name": "HELIX Conductor"
+  },
+  {
+    "sku": "IK E10.1-DVC2 MK2",
+    "id": 33086,
+    "slug": "helix-ik-e101-dvc2-mk2",
+    "name": "HELIX IK E10.1-DVC2 MK2"
+  },
+  {
+    "sku": "CONDUCTOR PRO",
+    "id": 33087,
+    "slug": "helix-conductor-pro",
+    "name": "HELIX CONDUCTOR PRO"
+  },
+  {
+    "sku": "UP C42BMW-FRT.3",
+    "id": 33088,
+    "slug": "match-up-c42bmw-frt3",
+    "name": "Match UP C42BMW-FRT.3"
+  },
+  {
+    "sku": "PP-BMW 1.4ASD",
+    "id": 33089,
+    "slug": "match-pp-bmw-14asd",
+    "name": "Match PP-BMW 1.4ASD"
+  },
+  {
+    "sku": "UP C42BMW-FRT.2",
+    "id": 33090,
+    "slug": "match-up-c42bmw-frt2",
+    "name": "Match UP C42BMW-FRT.2"
+  },
+  {
+    "sku": "CFMK100 BMW.3",
+    "id": 33091,
+    "slug": "helix-cfmk100-bmw3-bmw",
+    "name": "Helix CFMK100 BMW.3  (BMW )"
+  },
+  {
+    "sku": "UP 8BMW MK2",
+    "id": 33092,
+    "slug": "match-up-8bmw-mk2",
+    "name": "Match UP 8BMW MK2"
+  },
+  {
+    "sku": "UP X4BMW-CTR.3",
+    "id": 33093,
+    "slug": "match-up-x4bmw-ctr3",
+    "name": "Match UP X4BMW-CTR.3"
+  },
+  {
+    "sku": "UP 1FX",
+    "id": 33094,
+    "slug": "match-up-1fx",
+    "name": "MATCH UP 1FX"
+  },
+  {
+    "sku": "UP X4BMW-FRT.2",
+    "id": 33095,
+    "slug": "match-up-x4bmwfrt2",
+    "name": "MATCH UP X4BMW.FRT.2"
+  },
+  {
+    "sku": "EXTENSION CARD 2.0 - ANALOG IN",
+    "id": 33096,
+    "slug": "helix-extension-card-20-analog-in",
+    "name": "Helix Extension Card 2.0 – ANALOG IN"
+  },
+  {
+    "sku": "UP 10DSP MK2",
+    "id": 33097,
+    "slug": "match-up-10dsp-mk2",
+    "name": "MATCH UP 10DSP MK2"
+  },
+  {
+    "sku": "PP-BMW 1.9HK+SDMI",
+    "id": 33098,
+    "slug": "match-pp-bmw-19hksdmi",
+    "name": "MATCH PP-BMW 1.9HK+SDMI"
+  },
+  {
+    "sku": "PP-BMW 1.10RAM-HK",
+    "id": 33099,
+    "slug": "match-pp-bmw-110ram-hk",
+    "name": "MATCH PP-BMW 1.10RAM-HK"
+  },
+  {
+    "sku": "UP X4BMW-FRT.1",
+    "id": 33100,
+    "slug": "match-up-x4bmw-frt1",
+    "name": "Match UP X4BMW-FRT.1"
+  },
+  {
+    "sku": "PP-PAM 01",
+    "id": 33101,
+    "slug": "match-pp-pam-01",
+    "name": "MATCH PP-PAM 01"
+  },
+  {
+    "sku": "CFMK25 FIAT.1",
+    "id": 33102,
+    "slug": "helix-cfmk25-fiat1",
+    "name": "Helix CFMK25 FIAT.1"
+  },
+  {
+    "sku": "Ci3 K165.2FM-S3 MK2",
+    "id": 33103,
+    "slug": "helix-ci3-k1652fm-s3-mk2-3ohm",
+    "name": "Helix Ci3 K165.2FM-S3 MK2 - 3Ohm"
+  },
+  {
+    "sku": "UP 4DSP",
+    "id": 33104,
+    "slug": "match-up-4dsp",
+    "name": "MATCH UP 4DSP"
+  },
+  {
+    "sku": "CFMK20 FIAT.2",
+    "id": 33105,
+    "slug": "helix-cfmk20-fiat2",
+    "name": "HELIX CFMK20 FIAT.2"
+  },
+  {
+    "sku": "PP-AC 16a",
+    "id": 33106,
+    "slug": "match-pp-ac-16a-adapter-cable",
+    "name": "MATCH PP-AC 16a adapter cable"
+  },
+  {
+    "sku": "PP-PAC 08",
+    "id": 33107,
+    "slug": "match-pp-pac-08",
+    "name": "MATCH PP-PAC 08"
+  },
+  {
+    "sku": "CiA FR165.10",
+    "id": 33108,
+    "slug": "helix-cia-fr16510",
+    "name": "HELIX CiA FR165.10"
+  },
+  {
+    "sku": "CFMK25 VW.1",
+    "id": 33109,
+    "slug": "helix-cfmk25-vw1-volkswagen",
+    "name": "HELIX CFMK25 VW.1 -Volkswagen"
+  },
+  {
+    "sku": "CI3 C165.2FM-S3 MK2",
+    "id": 33110,
+    "slug": "helix-ci3-c1652fm-s3-mk2-3ohm",
+    "name": "Helix Ci3 C165.2FM-S3 MK2 - 3Ohm"
+  },
+  {
+    "sku": "CFMK20 FOR.1",
+    "id": 33111,
+    "slug": "helix-cfmk20-for1",
+    "name": "HELIX CFMK20 FOR.1"
+  },
+  {
+    "sku": "Ci3 T20FM-AL MK2",
+    "id": 33112,
+    "slug": "helix-ci3-t20fm-al-mk2",
+    "name": "HELIX Ci3 T20FM-AL MK2"
+  },
+  {
+    "sku": "IK EC10.1-DVC2 - VW MULTI-TRANS",
+    "id": 33113,
+    "slug": "helix-ik-ec101-dvc2-vw-multi-trans",
+    "name": "HELIX IK EC10.1-DVC2 – VW MULTI-TRANS"
+  },
+  {
+    "sku": "PP-PAC 25",
+    "id": 33114,
+    "slug": "match-pp-pac-25",
+    "name": "MATCH PP-PAC 25"
+  },
+  {
+    "sku": "PP-AC 24",
+    "id": 33115,
+    "slug": "match-pp-ac-24-adapter-cable",
+    "name": "MATCH PP-AC 24  adapter cable"
+  },
+  {
+    "sku": "PP-PAC 98",
+    "id": 33116,
+    "slug": "match-pp-pac-98",
+    "name": "MATCH PP-PAC 98"
+  },
+  {
+    "sku": "PP-HYUNDAI 1.6",
+    "id": 33117,
+    "slug": "match-pp-hyundai-16",
+    "name": "MATCH PP-HYUNDAI 1.6"
+  },
+  {
+    "sku": "PP-MQS 2.4",
+    "id": 33118,
+    "slug": "match-pp-mqs-24",
+    "name": "Match PP-MQS 2.4"
+  },
+  {
+    "sku": "PP-PAM 07",
+    "id": 33119,
+    "slug": "match-pp-pam-07",
+    "name": "MATCH PP-PAM 07"
+  },
+  {
+    "sku": "PP-PAM 80",
+    "id": 33120,
+    "slug": "match-pp-ac-80-adapter-cable",
+    "name": "MATCH PP-AC 80 adapter cable"
+  },
+  {
+    "sku": "CFMK20 MB.1",
+    "id": 33121,
+    "slug": "helix-cfmk20-mb1-mercedes-benz",
+    "name": "HELIX CFMK20 MB.1 ( Mercedes-Benz )"
+  },
+  {
+    "sku": "PP-MB 1.9MBUX-BUR.2",
+    "id": 33122,
+    "slug": "match-pp-mb-19mbux-bur-1",
+    "name": "MATCH PP-MB 1.9MBUX-BUR"
+  },
+  {
+    "sku": "CFMK100 MB.4",
+    "id": 33123,
+    "slug": "helix-cfmk100-mb4-mercedes-benz",
+    "name": "Helix CFMK100 MB.4 ( Mercedes-Benz )"
+  },
+  {
+    "sku": "UP X4MB-FRT",
+    "id": 33124,
+    "slug": "match-up-x4mb-frt",
+    "name": "Match UP X4MB-FRT"
+  },
+  {
+    "sku": "CFMK100 MB.1",
+    "id": 33125,
+    "slug": "helix-cfmk100-mb1-mercedes-benz",
+    "name": "Helix CFMK100 MB.1 ( Mercedes-Benz )"
+  },
+  {
+    "sku": "CFMK200 MB.2S",
+    "id": 33126,
+    "slug": "helix-cfmk200-mb1s",
+    "name": "Helix CFMK200 MB.1S"
+  },
+  {
+    "sku": "Ci5 M80FM-D3 CTR",
+    "id": 33127,
+    "slug": "helix-ci5-m80fm-d3-ctr",
+    "name": "HELIX Ci5 M80FM-D3 CTR"
+  },
+  {
+    "sku": "CFMK100 MB.3",
+    "id": 33128,
+    "slug": "helix-cfmk100-mb3-mercedes-benz",
+    "name": "Helix CFMK100 MB.3 ( Mercedes-Benz )"
+  },
+  {
+    "sku": "PP-MB 1.4ASD",
+    "id": 33129,
+    "slug": "match-pp-mb-14asd",
+    "name": "Match PP-MB 1.4ASD"
+  },
+  {
+    "sku": "PP-MB 1.9BUR",
+    "id": 33130,
+    "slug": "match-pp-mb-19bur",
+    "name": "MATCH PP-MB 1.9BUR"
+  },
+  {
+    "sku": "UP C42MB-FRT",
+    "id": 33131,
+    "slug": "match-up-c42mb-frt",
+    "name": "Match UP C42MB-FRT"
+  },
+  {
+    "sku": "UP S4MB-CTR",
+    "id": 33132,
+    "slug": "match-up-s4mb-ctr",
+    "name": "Match UP S4MB-CTR"
+  },
+  {
+    "sku": "UP S4MB-SUR",
+    "id": 33133,
+    "slug": "match-up-s4mb-sur",
+    "name": "Match UP S4MB-SUR"
+  },
+  {
+    "sku": "UP W8MB-S4.3 LHD",
+    "id": 33134,
+    "slug": "up-w8mb-s43-lhd",
+    "name": "UP W8MB-S4.3 LHD"
+  },
+  {
+    "sku": "UP C42MB-FRT.3",
+    "id": 33135,
+    "slug": "match-up-c42mb-frt3",
+    "name": "Match UP C42MB-FRT.3"
+  },
+  {
+    "sku": "CFMK100 MB.5",
+    "id": 33136,
+    "slug": "helix-cfmk100-mb5",
+    "name": "Helix CFMK100 MB.5"
+  },
+  {
+    "sku": "CFMK200 MB.1S",
+    "id": 33137,
+    "slug": "helix-cfmk200-mb1s-1",
+    "name": "Helix CFMK200 MB.1S"
+  },
+  {
+    "sku": "PP-MB 1.7MBUX ADVANCED",
+    "id": 33138,
+    "slug": "match-pp-mb-17mbux-advanced",
+    "name": "MATCH PP-MB 1.7MBUX Advanced"
+  },
+  {
+    "sku": "CFMK20 POR.1",
+    "id": 33139,
+    "slug": "helix-cfmk20-por1-porsche",
+    "name": "HELIX CFMK20 POR.1 ( Porsche )"
+  },
+  {
+    "sku": "PP-PAM 81",
+    "id": 33140,
+    "slug": "match-pp-pam-81",
+    "name": "MATCH PP-PAM 81"
+  },
+  {
+    "sku": "PP-MQS 2.4 BASIC",
+    "id": 33141,
+    "slug": "match-pp-mqs-24-1",
+    "name": "Match PP-MQS 2.4"
+  },
+  {
+    "sku": "PP-AC 96",
+    "id": 33142,
+    "slug": "match-pp-ac-96-adapter-cable",
+    "name": "MATCH PP-AC 96 adapter cable"
+  },
+  {
+    "sku": "CFMK100 POR.1",
+    "id": 33143,
+    "slug": "helix-cfmk100-por1",
+    "name": "HELIX CFMK100 POR.1"
+  },
+  {
+    "sku": "CWK POR3.W-225PC",
+    "id": 33144,
+    "slug": "helix-connect-cwk-por3w-225pc-porsche",
+    "name": "Helix Connect CWK POR3.W-225PC - Porsche"
+  },
+  {
+    "sku": "Ci7 W200FM-S3 + SG",
+    "id": 33145,
+    "slug": "helix-compose-i7-ci7-w200fm-s3-sg",
+    "name": "Helix Compose i7 - Ci7 W200FM-S3 + SG"
+  },
+  {
+    "sku": "PP-VAG 2.6 Porsche Edition",
+    "id": 33146,
+    "slug": "match-pp-vag-26-porsche-edition",
+    "name": "MATCH PP-VAG 2.6 Porsche Edition"
+  },
+  {
+    "sku": "PP-VAG 1.6",
+    "id": 33147,
+    "slug": "match-pp-vag-16",
+    "name": "MATCH PP-VAG 1.6"
+  },
+  {
+    "sku": "PP-UNI 2.38",
+    "id": 33148,
+    "slug": "match-pp-uni-238",
+    "name": "Match PP-UNI 2.38"
+  },
+  {
+    "sku": "CWK POR2.M-225FC",
+    "id": 33149,
+    "slug": "helix-cwk-por2m-225fc",
+    "name": "HELIX CWK POR2.M-225FC"
+  },
+  {
+    "sku": "CWK POR2.W-225PC",
+    "id": 33150,
+    "slug": "helix-cwk-por2w-225pc",
+    "name": "HELIX CWK POR2.W-225PC"
+  },
+  {
+    "sku": "IK E8.1-DVC2 MK2",
+    "id": 33151,
+    "slug": "helix-ik-e81-dvc2-mk2",
+    "name": "HELIX IK E8.1-DVC2 MK2"
+  },
+  {
+    "sku": "PP-PAM 37",
+    "id": 33152,
+    "slug": "match-pp-pam-37",
+    "name": "MATCH PP-PAM 37"
+  },
+  {
+    "sku": "CFMK20 TES.1",
+    "id": 33153,
+    "slug": "helix-cfmk20-tes1-tesla",
+    "name": "Helix CFMK20 TES.1 ( TESLA )"
+  },
+  {
+    "sku": "CFMK100 TES.1",
+    "id": 33154,
+    "slug": "helix-cfmk100-tes1-tesla",
+    "name": "Helix CFMK100 TES.1 ( TESLA )"
+  },
+  {
+    "sku": "CWK TES3.W-225PC",
+    "id": 33155,
+    "slug": "helix-cwk-tes3w-225pc",
+    "name": "HELIX CWK TES3.W-225PC"
+  },
+  {
+    "sku": "CiA FR200.10",
+    "id": 33156,
+    "slug": "helix-cia-fr20010",
+    "name": "HELIX CiA FR200.10"
+  },
+  {
+    "sku": "PP-TES .1.7B",
+    "id": 33157,
+    "slug": "pp-tes-17b",
+    "name": "PP-TES 1.7B"
+  },
+  {
+    "sku": "PP-TES 1.7B Ryzen",
+    "id": 33158,
+    "slug": "match-pp-tes-17b-ryzen",
+    "name": "MATCH PP-TES 1.7B Ryzen"
+  },
+  {
+    "sku": "PP-PAM 38",
+    "id": 33159,
+    "slug": "match-pp-pam-38",
+    "name": "MATCH PP-PAM 38"
+  },
+  {
+    "sku": "CFMK20 VW.2",
+    "id": 33160,
+    "slug": "helix-cfmk20-vw2-volkswagen",
+    "name": "HELIX CFMK20 VW.2 -Volkswagen"
+  },
+  {
+    "sku": "IK ER8.2-DVC2 MK2",
+    "id": 33161,
+    "slug": "helix-ik-er82-dvc2-mk2",
+    "name": "HELIX IK ER8.2-DVC2 MK2"
+  },
+  {
+    "catalogKey": "CWK BMW.FX-550CC",
+    "sku": "CWK BMW.FX-550C",
+    "id": 33162,
+    "slug": "helix-connect-cwk-bmwfx-550c-bmw",
+    "name": "Helix Connect CWK BMW.FX-550C - BMW",
+    "price": 179,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4678/CWK-BMW-FX-550CC.jpg"
+  },
+  {
+    "catalogKey": "CFMK165 BMW.1 (FDM)",
+    "sku": "CFMK165 BMW.1",
+    "id": 33163,
+    "slug": "helix-cfmk165-bmw1-bmw",
+    "name": "HELIX CFMK165 BMW.1 - Bmw",
+    "price": 790,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4851/CFMK165-BMW-1.jpg"
+  },
+  {
+    "catalogKey": "CFMK100 BMW.4 (+FDM)",
+    "sku": "CFMK100 BMW.4",
+    "id": 33164,
+    "slug": "helix-cfmk100-bmw4-bmw",
+    "name": "Helix CFMK100 BMW.4  (BMW )",
+    "price": 990,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/6/Product-5329/HELIX-CFMK100-BMW-4-2.jpg"
+  },
+  {
+    "catalogKey": "CFMK165 FIAT.1 (FDM)",
+    "sku": "CFMK165 FIAT.1",
+    "id": 33165,
+    "slug": "helix-cfmk165-fiat1-fiat",
+    "name": "HELIX CFMK165 FIAT.1 -FIAT",
+    "price": 790,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4899/CFMK165-FIAT-1.jpg"
+  },
+  {
+    "catalogKey": "CFMK165 VW.1 (FDM)",
+    "sku": "CFMK165 VW.1",
+    "id": 33166,
+    "slug": "helix-cfmk165-vw1-vag",
+    "name": "HELIX CFMK165 VW.1 - VAG",
+    "price": 790,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4667/CFMK165-VW-1.jpg"
+  },
+  {
+    "catalogKey": "CFMK165 FOR.4 (FDM)",
+    "sku": "CFMK165 FOR.4",
+    "id": 33167,
+    "slug": "helix-cfmk165-for4",
+    "name": "HELIX CFMK165 FOR.4",
+    "price": 990,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/6/Product-5090/HELIX-CFMK165-FOR-4-FDM2.jpg"
+  },
+  {
+    "catalogKey": "CFMK165 FOR.2 (FDM)",
+    "sku": "CFMK165 FOR.2",
+    "id": 33168,
+    "slug": "helix-cfmk165-for2-ford",
+    "name": "HELIX CFMK165 FOR.2  -Ford",
+    "price": 790,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/6/Product-5311/HELIX-CFMK165-FOR-2-FDM-2.jpg"
+  },
+  {
+    "catalogKey": "CFMK200 FOR.1 (FDM)",
+    "sku": "CFMK200 FOR.1",
+    "id": 33169,
+    "slug": "helix-cfmk200-for1-ford",
+    "name": "HELIX CFMK200 FOR.1 - Ford",
+    "price": 990,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/6/Product-5089/CFMK200-FOR-1.jpg"
+  },
+  {
+    "catalogKey": "IK ES10.1-DVC2",
+    "sku": "IK ES10.1-DVC2 MK2",
+    "id": 33170,
+    "slug": "helix-ik-es101-dvc2-mk2",
+    "name": "HELIX IK ES10.1-DVC2 MK2",
+    "price": 2790,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/7/Product-6061/HELIX-IMPACT-IK-ES10-1-DVC2-MK3.jpg"
+  },
+  {
+    "catalogKey": "CFMK165 MB.3 (FDM)",
+    "sku": "CFMK165 MB.3",
+    "id": 33171,
+    "slug": "helix-cfmk165-mb3-fdm",
+    "name": "Helix CFMK165 MB.3 (FDM)",
+    "price": 790,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/6/Product-5770/HELIX-CFMK165-MB-3-FDM-2.jpg"
+  },
+  {
+    "catalogKey": "UP W8MB-S4 LHD",
+    "sku": "UP W8MB-S4",
+    "id": 33172,
+    "slug": "match-up-w8mb-s4-lhd",
+    "name": "MATCH UP W8MB-S4 LHD",
+    "price": 4390,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/3/Product-2824/UP-W8MB-S4.jpg"
+  },
+  {
+    "catalogKey": "CWK MB.FX-550CC",
+    "sku": "CWK MB.FX-550C",
+    "id": 33173,
+    "slug": "helix-connect-cwk-mbfx-550c-mercedes",
+    "name": "Helix Connect CWK MB.FX-550C - Mercedes",
+    "price": 179,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4677/CWK-MB-FX-550CC4-1.jpg"
+  },
+  {
+    "catalogKey": "CFMK165 MB.1 (FDM)",
+    "sku": "CFMK165 MB.1",
+    "id": 33174,
+    "slug": "helix-cfmk165-mb1-mercedes-benz",
+    "name": "Helix CFMK165 MB.1 - Mercedes Benz",
+    "price": 690,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4665/CFMK165-MB-1-.jpg"
+  },
+  {
+    "catalogKey": "BT HD STREAMER",
+    "sku": "HELIX BT HD STREAMER",
+    "id": 33175,
+    "slug": "helix-bt-hd-streamer",
+    "name": "Helix BT HD Streamer",
+    "price": 1490,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4950/100267040927-kopio6.jpg"
+  },
+  {
+    "catalogKey": "MEC BT HD",
+    "sku": "MEC BT HD UP 8 DSP",
+    "id": 33176,
+    "slug": "match-mec-bt-hd-match-up-8bmw-up-8dsp-seka-up-6dsp",
+    "name": "Match MEC BT HD – Match UP 8BMW, UP 8DSP sekä UP 6DSP",
+    "price": 1490,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4364/BT-HD-dsp.jpeg"
+  },
+  {
+    "catalogKey": "CFMK165 MB.2 (FDM)",
+    "sku": "CFMK165 MB.2",
+    "id": 33177,
+    "slug": "helix-cfmk165-mb2-mercedes-benz",
+    "name": "Helix CFMK165 MB.2 - Mercedes-Benz",
+    "price": 790,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4903/CFMK165-MB-2-.jpg"
+  },
+  {
+    "catalogKey": "CFMK165 MB.7 (FDM)",
+    "sku": "CFMK165 MB.7",
+    "id": 33178,
+    "slug": "helix-cfmk165-mb7",
+    "name": "HELIX CFMK165 MB.7",
+    "price": 790,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/7/Product-6168/HELIX-CFM165-MB-7FDM-2.jpg"
+  },
+  {
+    "catalogKey": "MEC ANALOG IN",
+    "sku": "MEC ANALOG IN - UP 8DSP",
+    "id": 33179,
+    "slug": "match-mec-analog-in-up-8bmw-up-8dsp-up-6dsp",
+    "name": "Match MEC ANALOG IN - UP 8BMW / UP 8DSP / UP 6DSP",
+    "price": 990,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4366/ANALOG.jpeg"
+  },
+  {
+    "catalogKey": "CFMK200 POR.1 (FDM)",
+    "sku": "CFMK200 POR.1",
+    "id": 33180,
+    "slug": "helix-cfmk200-por1-porsche",
+    "name": "HELIX CFMK200 POR.1 - Porsche",
+    "price": 1190,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4673/CFMK200-POR-1.jpg"
+  },
+  {
+    "catalogKey": "CWK POR.FX-550CC",
+    "sku": "CWK POR.FX-550C",
+    "id": 33181,
+    "slug": "helix-connect-cwk-porfx-550c-porsche",
+    "name": "Helix Connect CWK POR.FX-550C - Porsche",
+    "price": 179,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4680/CWK-POR-FX-550CC.jpg"
+  },
+  {
+    "catalogKey": "CFMK200 POR.7 (FDM)",
+    "sku": "CFMK200 POR.7",
+    "id": 33182,
+    "slug": "cfmk200-por7-porsche",
+    "name": "CFMK200 POR.7 - Porsche",
+    "price": 990,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4769/CFMK200-POR-7.jpg"
+  },
+  {
+    "catalogKey": "CFMK165 TOY.1 (FDM)",
+    "sku": "CFMK165 TOY.1",
+    "id": 33183,
+    "slug": "helix-cfmk165-toy1",
+    "name": "HELIX CFMK165 TOY.1",
+    "price": 790,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/6/Product-5087/CFMK165-TOY-1-2.jpg"
+  },
+  {
+    "catalogKey": "CFMK200 TES.1 (FDM)",
+    "sku": "CFMK200 TES.1",
+    "id": 33184,
+    "slug": "helix-cfmk200-tes1-tesla-model-3",
+    "name": "HELIX CFMK200 TES.1 - Tesla Model 3",
+    "price": 990,
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4675/CFMK200-TES-1.jpg"
+  }
+]
