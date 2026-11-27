@@ -913,7 +913,7 @@
 
     async function init() {
       try {
-        const res = await fetch('dbakuten_car_catalog.min.json');
+        const res = await fetch('dbakuten_car_catalog.min.json?v=3.0.1');
         catalog = await res.json();
         populateMakes();
       } catch (e) {
