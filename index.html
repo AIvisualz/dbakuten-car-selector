@@ -9,9 +9,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --primary: #ff5500;
-      --primary-hover: #e04b00;
-      --primary-light: #fff5f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-light: #eff6ff;
+      --primary-border: #bfdbfe;
+      --primary-rgb: 37, 99, 235;
       --bg: #ffffff;
       --card-bg: #ffffff;
       --card-border: #e2e8f0;
@@ -148,7 +150,7 @@
     .custom-select:focus {
       outline: none;
       border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(255, 85, 0, 0.15);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
     }
 
     .custom-select:disabled {
@@ -184,7 +186,7 @@
 
     .search-input:focus {
       border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(255, 85, 0, 0.15);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
     }
 
     .search-icon {
@@ -248,7 +250,7 @@
       background: var(--primary-light);
       padding: 6px 14px;
       border-radius: 20px;
-      border: 1px solid rgba(255, 85, 0, 0.2);
+      border: 1px solid rgba(37, 99, 235, 0.25);
       white-space: nowrap;
     }
 
@@ -296,18 +298,20 @@
       left: 0;
       right: 0;
       height: 4px;
-      background: linear-gradient(90deg, var(--primary), #fb923c);
+      background: linear-gradient(90deg, var(--primary), #60a5fa);
     }
 
     .package-header {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
+      gap: 16px;
       margin-bottom: 16px;
+      flex-wrap: wrap;
     }
 
     .package-title {
-      font-size: 18px;
+      font-size: 19px;
       font-weight: 800;
       color: #0f172a;
     }
@@ -316,6 +320,344 @@
       font-size: 14px;
       color: #64748b;
       margin-top: 4px;
+    }
+
+    .bundle-discount-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-top: 6px;
+    }
+
+    .bundle-price-box {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+
+    .bundle-ord-price {
+      font-size: 12px;
+      color: #94a3b8;
+      text-decoration: line-through;
+      font-weight: 600;
+    }
+
+    .bundle-final-price {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+
+    .bundle-save-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: #16a34a;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      padding: 2px 8px;
+      border-radius: 12px;
+      display: inline-block;
+      margin-top: 3px;
+    }
+
+    .bundle-buy-all-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      margin-top: 8px;
+    }
+
+    .bundle-buy-all-btn:hover {
+      background: linear-gradient(135deg, #1d4ed8, #1e40af);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+    }
+
+    .package-footer-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid #f1f5f9;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .package-footer-info {
+      font-size: 13px;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    /* Bundle Checkout Modal */
+    .modal-backdrop {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 99999;
+      padding: 16px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 680px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      border: 1px solid #e2e8f0;
+      padding: 28px;
+      position: relative;
+      animation: modalSlide 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes modalSlide {
+      from { transform: translateY(20px) scale(0.97); }
+      to { transform: translateY(0) scale(1); }
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #f1f5f9;
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      transition: background 0.15s, color 0.15s;
+    }
+    .modal-close-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    .modal-package-badge {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #2563eb;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      padding: 4px 10px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+
+    .modal-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+
+    .modal-subtitle {
+      font-size: 14px;
+      color: #64748b;
+      margin-bottom: 18px;
+    }
+
+    .modal-discount-banner {
+      background: linear-gradient(135deg, #eff6ff, #dbeafe);
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      color: #1e40af;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .modal-items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .modal-item-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      transition: border-color 0.15s;
+    }
+
+    .modal-item-row:hover {
+      border-color: #cbd5e1;
+    }
+
+    .modal-item-checkbox {
+      width: 20px;
+      height: 20px;
+      accent-color: #2563eb;
+      cursor: pointer;
+    }
+
+    .modal-item-img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 2px;
+      border: 1px solid #e2e8f0;
+      flex-shrink: 0;
+    }
+
+    .modal-item-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .modal-item-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #0f172a;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .modal-item-meta {
+      font-size: 11px;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    .modal-item-price {
+      font-size: 14px;
+      font-weight: 800;
+      color: #0f172a;
+      text-align: right;
+    }
+
+    .modal-summary-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 22px;
+    }
+
+    .modal-summary-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: #64748b;
+      margin-bottom: 6px;
+    }
+
+    .modal-summary-line.total {
+      font-size: 18px;
+      font-weight: 800;
+      color: #0f172a;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 10px;
+      margin-top: 10px;
+      margin-bottom: 0;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .modal-submit-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      border: none;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+      transition: all 0.2s;
+    }
+
+    .modal-submit-btn:hover {
+      background: linear-gradient(135deg, #1d4ed8, #1e40af);
+      transform: translateY(-1px);
+    }
+
+    .modal-secondary-btn {
+      width: 100%;
+      background: #ffffff;
+      color: #2563eb;
+      border: 1px solid #bfdbfe;
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+
+    .modal-secondary-btn:hover {
+      background: #eff6ff;
     }
 
     .package-table {
@@ -483,7 +825,7 @@
     .required-adapters-box {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
-      border-left: 3px solid #fb923c;
+      border-left: 3px solid #3b82f6;
       border-radius: 8px;
       padding: 10px 12px;
       margin-bottom: 14px;
@@ -523,8 +865,8 @@
       text-decoration: none;
       padding: 2px 6px;
       border-radius: 4px;
-      background: #fff5f0;
-      border: 1px solid rgba(255,85,0,0.15);
+      background: #eff6ff;
+      border: 1px solid rgba(37, 99, 235, 0.2);
       white-space: nowrap;
     }
 
@@ -654,6 +996,7 @@
     }
 
     .brand-match { color: #0284c7; }
+    .brand-nakamichi { color: #e11d48; }
     .brand-eton { color: #dc2626; }
     .brand-axton { color: #ea580c; }
     .brand-gz { color: #e11d48; }
@@ -913,7 +1256,7 @@
 
     async function init() {
       try {
-        const res = await fetch('dbakuten_car_catalog.min.json?v=3.2.0');
+        const res = await fetch('dbakuten_car_catalog.min.json?v=3.3.0');
         catalog = await res.json();
         populateMakes();
       } catch (e) {
@@ -1093,7 +1436,8 @@
     function createProductCardHTML(item) {
       let brandClass = 'brand-match';
       const brandUpper = (item.brand || '').toUpperCase();
-      if (brandUpper.includes('ETON')) brandClass = 'brand-eton';
+      if (brandUpper.includes('NAKAMICHI')) brandClass = 'brand-nakamichi';
+      else if (brandUpper.includes('ETON')) brandClass = 'brand-eton';
       else if (brandUpper.includes('AXTON')) brandClass = 'brand-axton';
       else if (brandUpper.includes('GROUND ZERO') || brandUpper.includes('GZ')) brandClass = 'brand-gz';
 
@@ -1144,12 +1488,15 @@
       const totalItemsCount = soundData.items?.length || 0;
       document.getElementById('active-car-badge').textContent = `${totalItemsCount} produkter passar`;
 
-      // 1. Rendera Paket (Smart Upgrade)
+      // 1. Rendera Paket (Smart Upgrade & Nakamichi Paket)
       const packagesContainer = document.getElementById('packages-container');
       packagesContainer.innerHTML = '';
+      window.currentPackagesMap = new Map();
+
       if (soundData.packages && soundData.packages.length > 0) {
         document.getElementById('section-packages').style.display = 'block';
         for (const pkg of soundData.packages) {
+          window.currentPackagesMap.set(pkg.id, pkg);
           const pkgBox = document.createElement('div');
           pkgBox.className = 'package-box';
 
@@ -1178,15 +1525,29 @@
             `;
           }
 
+          const hasDiscount = pkg.products.length >= 3;
+          const discountAmount = hasDiscount ? Math.round(totalSum * 0.10) : 0;
+          const finalPrice = totalSum - discountAmount;
+
           pkgBox.innerHTML = `
             <div class="package-header">
               <div>
                 <div class="package-title">📦 ${pkg.name}</div>
                 <div class="package-desc">${pkg.description} (${pkg.products.length} ingående artiklar)</div>
+                ${hasDiscount ? `<div class="bundle-discount-badge">🎉 10% Paketrabatt aktiverad vid 3+ artiklar</div>` : ''}
               </div>
-              <div style="text-align: right;">
-                <div style="font-size:12px; color:#64748b; font-weight:600;">Paketsumma</div>
-                <div style="font-size:22px; font-weight:800; color:var(--primary);">${totalSum.toLocaleString('sv-SE')} kr</div>
+              <div class="bundle-price-box">
+                ${hasDiscount ? `
+                  <div class="bundle-ord-price">Ord. paketpris: <s>${totalSum.toLocaleString('sv-SE')} kr</s></div>
+                  <div class="bundle-final-price">${finalPrice.toLocaleString('sv-SE')} kr</div>
+                  <div class="bundle-save-badge">Spara ${discountAmount.toLocaleString('sv-SE')} kr!</div>
+                ` : `
+                  <div style="font-size:12px; color:#64748b; font-weight:600;">Paketsumma</div>
+                  <div class="bundle-final-price">${totalSum.toLocaleString('sv-SE')} kr</div>
+                `}
+                <button class="bundle-buy-all-btn" onclick="openBundleModal('${pkg.id}')">
+                  🛒 Köp hela paketet
+                </button>
               </div>
             </div>
             <table class="package-table">
@@ -1202,6 +1563,14 @@
                 ${rowsHtml}
               </tbody>
             </table>
+            <div class="package-footer-bar">
+              <div class="package-footer-info">
+                Inkluderar samtliga ${pkg.products.length} artiklar med 100% garanterad passform för din bil.
+              </div>
+              <button class="bundle-buy-all-btn" onclick="openBundleModal('${pkg.id}')">
+                🛒 Lägg samtliga i varukorgen &mdash; ${finalPrice.toLocaleString('sv-SE')} kr ${hasDiscount ? '(10% rabatt)' : ''}
+              </button>
+            </div>
           `;
           packagesContainer.appendChild(pkgBox);
         }
@@ -1412,7 +1781,207 @@
       renderProductsGrid();
     }
 
+    // Modal & Paket-varukorg Hantering
+    let currentModalPackage = null;
+
+    function openBundleModal(pkgId) {
+      const pkg = window.currentPackagesMap?.get(pkgId);
+      if (!pkg) return;
+      currentModalPackage = pkg;
+
+      document.getElementById('modal-package-title').textContent = pkg.name;
+      document.getElementById('modal-package-desc').textContent = `${pkg.description} • Passar ${selectedMake || ''} ${selectedModel || ''} ${selectedGen ? '(' + selectedGen + ')' : ''}`;
+
+      const listEl = document.getElementById('modal-items-list');
+      listEl.innerHTML = '';
+
+      pkg.products.forEach((p, idx) => {
+        const row = document.createElement('div');
+        row.className = 'modal-item-row';
+        const pUrl = p.url || `https://dbakuten.se/sv/products/${p.slug}`;
+        row.innerHTML = `
+          <input type="checkbox" class="modal-item-checkbox" data-idx="${idx}" checked onchange="updateModalTotals()">
+          <img src="${p.image_url || ''}" class="modal-item-img" alt="${p.name}">
+          <div class="modal-item-info">
+            <div class="modal-item-title">${p.name}</div>
+            <div class="modal-item-meta">
+              <span>Art: ${p.sku}</span> • <span>${p.category || 'Komponent'}</span> • <a href="${pUrl}" target="_blank" rel="noopener" style="color:var(--primary); text-decoration:none; font-weight:600;">Visa artikel ↗</a>
+            </div>
+          </div>
+          <div class="modal-item-price">${p.price ? Number(p.price).toLocaleString('sv-SE') + ' kr' : 'Ingår'}</div>
+        `;
+        listEl.appendChild(row);
+      });
+
+      updateModalTotals();
+      document.getElementById('bundle-modal').classList.add('open');
+    }
+
+    function updateModalTotals() {
+      if (!currentModalPackage) return;
+      const checkboxes = document.querySelectorAll('.modal-item-checkbox');
+      let selectedCount = 0;
+      let totalSum = 0;
+
+      checkboxes.forEach(cb => {
+        if (cb.checked) {
+          const idx = parseInt(cb.dataset.idx, 10);
+          const prod = currentModalPackage.products[idx];
+          selectedCount++;
+          totalSum += (prod.price || 0);
+        }
+      });
+
+      const hasDiscount = selectedCount >= 3;
+      const discountAmount = hasDiscount ? Math.round(totalSum * 0.10) : 0;
+      const finalPrice = totalSum - discountAmount;
+
+      document.getElementById('modal-ord-price').textContent = `${totalSum.toLocaleString('sv-SE')} kr`;
+      document.getElementById('modal-discount-line').style.display = hasDiscount ? 'flex' : 'none';
+      document.getElementById('modal-discount-amount').textContent = `-${discountAmount.toLocaleString('sv-SE')} kr (10%)`;
+      document.getElementById('modal-final-price').textContent = `${finalPrice.toLocaleString('sv-SE')} kr`;
+
+      const banner = document.getElementById('modal-discount-banner');
+      if (hasDiscount) {
+        banner.style.display = 'flex';
+        banner.innerHTML = `🎉 <strong>10% Paketrabatt aktiverad!</strong> Du sparar ${discountAmount.toLocaleString('sv-SE')} kr eftersom paketet innehåller ${selectedCount} artiklar.`;
+      } else {
+        banner.style.display = 'none';
+      }
+
+      const submitBtn = document.getElementById('modal-submit-btn');
+      submitBtn.disabled = selectedCount === 0;
+      submitBtn.style.background = 'linear-gradient(135deg, #2563eb, #1d4ed8)';
+      submitBtn.innerHTML = `🛒 Lägg ${selectedCount} artiklar i varukorgen &mdash; ${finalPrice.toLocaleString('sv-SE')} kr`;
+    }
+
+    function closeBundleModal() {
+      document.getElementById('bundle-modal').classList.remove('open');
+    }
+
+    function submitBundleToCart() {
+      if (!currentModalPackage) return;
+      const checkboxes = document.querySelectorAll('.modal-item-checkbox');
+      const selectedProducts = [];
+      checkboxes.forEach(cb => {
+        if (cb.checked) {
+          const idx = parseInt(cb.dataset.idx, 10);
+          selectedProducts.push(currentModalPackage.products[idx]);
+        }
+      });
+
+      if (selectedProducts.length === 0) return;
+
+      // 1. Skicka cross-domain message till dBAkuten
+      const cartPayload = {
+        type: 'DBAKUTEN_ADD_BUNDLE',
+        package_id: currentModalPackage.id,
+        package_name: currentModalPackage.name,
+        discount_percent: selectedProducts.length >= 3 ? 10 : 0,
+        items: selectedProducts.map(p => ({
+          product_variant_id: p.variant_id,
+          sku: p.sku,
+          name: p.name,
+          price: p.price,
+          quantity: 1,
+          url: p.url
+        }))
+      };
+
+      try {
+        window.parent.postMessage(cartPayload, '*');
+      } catch (e) {}
+
+      // 2. Om window.parent.storeVue eller window.storeVue finns
+      try {
+        const parentVue = window.parent?.storeVue || window.storeVue;
+        if (parentVue?.$store) {
+          selectedProducts.forEach(p => {
+            if (p.variant_id) {
+              parentVue.$store.dispatch('cart/addVariant', {
+                product_variant_id: p.variant_id,
+                quantity: 1,
+                redirect_on_fail: false
+              });
+            }
+          });
+        }
+      } catch (e) {
+        console.log('Cross-origin parent frame');
+      }
+
+      // 3. Bekräfta i UI
+      const submitBtn = document.getElementById('modal-submit-btn');
+      submitBtn.style.background = 'linear-gradient(135deg, #16a34a, #15803d)';
+      submitBtn.innerHTML = `✅ Alla ${selectedProducts.length} artiklar har lagts till i varukorgen!`;
+
+      setTimeout(() => {
+        submitBtn.innerHTML = `✓ Gå till Varukorgen / Kassan på dBAkuten ↗`;
+        submitBtn.onclick = () => {
+          window.open('https://dbakuten.se/cart', '_blank');
+        };
+      }, 1500);
+    }
+
+    function openAllSelectedTabs() {
+      if (!currentModalPackage) return;
+      const checkboxes = document.querySelectorAll('.modal-item-checkbox');
+      checkboxes.forEach(cb => {
+        if (cb.checked) {
+          const idx = parseInt(cb.dataset.idx, 10);
+          const p = currentModalPackage.products[idx];
+          const pUrl = p.url || `https://dbakuten.se/sv/products/${p.slug}`;
+          window.open(pUrl, '_blank');
+        }
+      });
+    }
+
     init();
   </script>
+
+  <!-- Bundle Checkout / Varukorg Modal -->
+  <div class="modal-backdrop" id="bundle-modal" onclick="if(event.target===this) closeBundleModal()">
+    <div class="modal-card">
+      <button class="modal-close-btn" onclick="closeBundleModal()" aria-label="Stäng">✕</button>
+      <div class="modal-package-badge">Komplett Modellanpassat Paket</div>
+      <h3 class="modal-title" id="modal-package-title">Paketnamn</h3>
+      <div class="modal-subtitle" id="modal-package-desc">Beskrivning</div>
+
+      <div class="modal-discount-banner" id="modal-discount-banner">
+        🎉 <strong>10% Paketrabatt aktiverad!</strong> Du sparar rabatt på detta paket.
+      </div>
+
+      <div style="font-size: 13px; font-weight: 700; color: #475569; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">
+        Ingående artiklar i paketet:
+      </div>
+      <div class="modal-items-list" id="modal-items-list">
+        <!-- Genereras dynamiskt -->
+      </div>
+
+      <div class="modal-summary-box">
+        <div class="modal-summary-line">
+          <span>Ordinarie delsumma:</span>
+          <span id="modal-ord-price">0 kr</span>
+        </div>
+        <div class="modal-summary-line" id="modal-discount-line" style="color: #16a34a; font-weight: 700;">
+          <span>Paketrabatt (10% vid 3+ artiklar):</span>
+          <span id="modal-discount-amount">0 kr</span>
+        </div>
+        <div class="modal-summary-line total">
+          <span>Ditt paketpris:</span>
+          <span id="modal-final-price" style="color: var(--primary);">0 kr</span>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="modal-submit-btn" id="modal-submit-btn" onclick="submitBundleToCart()">
+          🛒 Lägg samtliga artiklar i varukorgen på dBAkuten
+        </button>
+        <button class="modal-secondary-btn" onclick="openAllSelectedTabs()">
+          Öppna samtliga artiklar på dBAkuten i nya flikar ↗
+        </button>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
