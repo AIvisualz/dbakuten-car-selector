@@ -998,7 +998,7 @@
     .brand-match { color: #0284c7; }
     .brand-nakamichi { color: #e11d48; }
     .brand-eton { color: #dc2626; }
-    .brand-axton { color: #ea580c; }
+    .brand-axton { color: #2563eb; }
     .brand-gz { color: #e11d48; }
 
     .product-pos {
@@ -1256,7 +1256,7 @@
 
     async function init() {
       try {
-        const res = await fetch('dbakuten_car_catalog.min.json?v=3.3.0');
+        const res = await fetch('dbakuten_car_catalog.min.json?v=3.4.0');
         catalog = await res.json();
         populateMakes();
       } catch (e) {
