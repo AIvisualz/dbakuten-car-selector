@@ -1718,7 +1718,7 @@
         const cat = (p.cat || p.category || '').toLowerCase();
         if (cat.includes('högtalare') || cat.includes('speaker')) speakers++;
         else if (cat.includes('slutsteg') || cat.includes('dsp') || cat.includes('amp')) amps++;
-        else if (cat.includes('kabel') || cat.includes('adapter') || cat.includes('harness')) cables++;
+        else if (cat.includes('kablag') || cat.includes('kabel') || cat.includes('adaptr') || cat.includes('adapter') || cat.includes('harness')) cables++;
         else if (cat.includes('sub') || cat.includes('bas')) subs++;
       }
       document.getElementById('count-all').textContent = currentProductsList.length;
@@ -1737,7 +1737,7 @@
         const cat = (p.cat || p.category || '').toLowerCase();
         if (currentCategory === 'Högtalare') return cat.includes('högtalare') || cat.includes('speaker');
         if (currentCategory === 'DSP & Slutsteg') return cat.includes('slutsteg') || cat.includes('dsp') || cat.includes('amp');
-        if (currentCategory === 'Kablage & Adaptrar') return cat.includes('kabel') || cat.includes('adapter') || cat.includes('harness');
+        if (currentCategory === 'Kablage & Adaptrar') return cat.includes('kablag') || cat.includes('kabel') || cat.includes('adaptr') || cat.includes('adapter') || cat.includes('harness');
         if (currentCategory === 'Subwoofers') return cat.includes('sub') || cat.includes('bas');
         return true;
       });
