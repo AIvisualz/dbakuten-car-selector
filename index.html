@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>dBAkuten Bilsökare - Hitta rätt ljud till din bil</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -996,7 +999,6 @@
     }
 
     .brand-match { color: #0284c7; }
-    .brand-nakamichi { color: #e11d48; }
     .brand-eton { color: #dc2626; }
     .brand-axton { color: #2563eb; }
     .brand-gz { color: #e11d48; }
@@ -1175,7 +1177,7 @@
     <div id="section-packages" style="display: none;">
       <div class="section-title-wrap">
         <div>
-          <h2 class="section-heading">📦 Modellanpassade Ljudpaket & Uppgraderingar</h2>
+          <h2 class="section-heading">Modellanpassade Ljudpaket & Uppgraderingar</h2>
           <p class="section-sub">Färdiga Plug & Play-paket framtagna specifikt för bilens akustik och kablage.</p>
         </div>
       </div>
@@ -1186,7 +1188,7 @@
     <div id="section-positions" style="display: none;">
       <div class="section-title-wrap">
         <div>
-          <h2 class="section-heading">🔊 Högtalare per placering & monteringskrav</h2>
+          <h2 class="section-heading">Högtalare per placering & monteringskrav</h2>
           <p class="section-sub">Se exakt vilka högtalare som passar och vilka monteringsringar/adaptrar som krävs för respektive dörr.</p>
         </div>
       </div>
@@ -1197,7 +1199,7 @@
     <div id="section-dsp" style="display: none;">
       <div class="section-title-wrap">
         <div>
-          <h2 class="section-heading">⚡ Plug & Play DSP & Slutsteg</h2>
+          <h2 class="section-heading">Plug & Play DSP & Slutsteg</h2>
           <p class="section-sub">Ansluts direkt till bilens originalhuvudenhet via anpassat kablage utan åverkan.</p>
         </div>
       </div>
@@ -1208,7 +1210,7 @@
     <div id="section-steering" style="display: none;">
       <div class="section-title-wrap">
         <div>
-          <h2 class="section-heading">🎛️ Rattstyrningsadaptrar (vid stereobyte)</h2>
+          <h2 class="section-heading">Rattstyrningsadaptrar (vid stereobyte)</h2>
           <p class="section-sub">Behåll rattknappar och varningsljud om du byter ut originalstereon.</p>
         </div>
       </div>
@@ -1219,26 +1221,22 @@
     <div id="section-all-products" style="display: none;">
       <div class="section-title-wrap">
         <div>
-          <h2 class="section-heading">📋 Samtliga kompatibla artiklar</h2>
+          <h2 class="section-heading">Samtliga kompatibla artiklar</h2>
           <p class="section-sub">Filtrera fritt bland alla godkända artiklar för bilen.</p>
         </div>
       </div>
       <div class="category-tabs" id="category-tabs">
         <button class="tab-btn active" data-cat="all">Alla <span class="tab-count" id="count-all">0</span></button>
-        <button class="tab-btn" data-cat="Högtalare">🔊 Högtalare <span class="tab-count" id="count-speakers">0</span></button>
-        <button class="tab-btn" data-cat="DSP & Slutsteg">⚡ Plug & Play DSP & Slutsteg <span class="tab-count" id="count-amps">0</span></button>
-        <button class="tab-btn" data-cat="Kablage & Adaptrar">🔌 Kablage & Adaptrar <span class="tab-count" id="count-cables">0</span></button>
-        <button class="tab-btn" data-cat="Subwoofers">🔈 Subwoofers & Basar <span class="tab-count" id="count-subs">0</span></button>
+        <button class="tab-btn" data-cat="Högtalare">Högtalare <span class="tab-count" id="count-speakers">0</span></button>
+        <button class="tab-btn" data-cat="DSP & Slutsteg">Plug & Play DSP & Slutsteg <span class="tab-count" id="count-amps">0</span></button>
+        <button class="tab-btn" data-cat="Kablage & Adaptrar">Kablage & Adaptrar <span class="tab-count" id="count-cables">0</span></button>
+        <button class="tab-btn" data-cat="Subwoofers">Subwoofers & Basar <span class="tab-count" id="count-subs">0</span></button>
       </div>
       <div class="products-grid" id="products-grid"></div>
     </div>
 
     <!-- Initial Placeholder State -->
     <div id="initial-placeholder" class="empty-state">
-      <svg width="48" height="48" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path>
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"></path>
-      </svg>
       <h3>Välj din bil i rullgardinerna ovan</h3>
       <p>Välj bilmärke, modell, årsmodell och fabriksljudsystem för att se exakta modellanpassade paket och högtalare med erforderliga adaptrar.</p>
     </div>
@@ -1256,7 +1254,7 @@
 
     async function init() {
       try {
-        const res = await fetch('dbakuten_car_catalog.min.json?v=3.4.0');
+        const res = await fetch('dbakuten_car_catalog.min.json?v=3.5.0&t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
         catalog = await res.json();
         populateMakes();
       } catch (e) {
@@ -1436,22 +1434,21 @@
     function createProductCardHTML(item) {
       let brandClass = 'brand-match';
       const brandUpper = (item.brand || '').toUpperCase();
-      if (brandUpper.includes('NAKAMICHI')) brandClass = 'brand-nakamichi';
-      else if (brandUpper.includes('ETON')) brandClass = 'brand-eton';
+      if (brandUpper.includes('ETON')) brandClass = 'brand-eton';
       else if (brandUpper.includes('AXTON')) brandClass = 'brand-axton';
       else if (brandUpper.includes('GROUND ZERO') || brandUpper.includes('GZ')) brandClass = 'brand-gz';
 
       const priceDisplay = item.price ? `${Number(item.price).toLocaleString('sv-SE')} kr` : 'Se pris i butik';
       const inStock = item.stock > 0;
       const stockDisplay = inStock
-        ? `<span class="stock-indicator stock-in">● Finns i lager (${item.stock} st)</span>`
-        : `<span class="stock-indicator stock-out">○ Beställningsvara</span>`;
+        ? `<span class="stock-indicator stock-in">Finns i lager (${item.stock} st)</span>`
+        : `<span class="stock-indicator stock-out">Beställningsvara</span>`;
 
       const productUrl = item.url || `https://dbakuten.se/sv/products/${item.slug}`;
 
       const imgTag = item.image_url
         ? `<img src="${item.image_url}" alt="${item.name}" loading="lazy">`
-        : `<svg width="56" height="56" fill="none" stroke="#94a3b8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>`;
+        : `<span style="font-size:12px; color:#94a3b8;">Bild saknas</span>`;
 
       return `
         <div class="product-card">
@@ -1460,7 +1457,7 @@
             ${imgTag}
           </div>
           <div class="product-body">
-            <div class="product-pos">📍 ${item.pos || item.category || 'Modellanpassad'}</div>
+            <div class="product-pos">${item.pos || item.category || 'Modellanpassad'}</div>
             <div class="product-name" title="${item.name}">${item.name}</div>
             <div class="product-sku">Artikelnr: ${item.sku}</div>
             ${item.notes ? `<div style="font-size:12px; color:#64748b; margin-bottom:8px;">${item.notes}</div>` : ''}
@@ -1532,21 +1529,21 @@
           pkgBox.innerHTML = `
             <div class="package-header">
               <div>
-                <div class="package-title">📦 ${pkg.name}</div>
+                <div class="package-title">${pkg.name}</div>
                 <div class="package-desc">${pkg.description} (${pkg.products.length} ingående artiklar)</div>
-                ${hasDiscount ? `<div class="bundle-discount-badge">🎉 10% Paketrabatt aktiverad vid 3+ artiklar</div>` : ''}
+                ${hasDiscount ? `<div class="bundle-discount-badge">10% Paketrabatt aktiverad vid 3+ artiklar</div>` : ''}
               </div>
               <div class="bundle-price-box">
                 ${hasDiscount ? `
                   <div class="bundle-ord-price">Ord. paketpris: <s>${totalSum.toLocaleString('sv-SE')} kr</s></div>
                   <div class="bundle-final-price">${finalPrice.toLocaleString('sv-SE')} kr</div>
-                  <div class="bundle-save-badge">Spara ${discountAmount.toLocaleString('sv-SE')} kr!</div>
+                  <div class="bundle-save-badge">Spara ${discountAmount.toLocaleString('sv-SE')} kr</div>
                 ` : `
                   <div style="font-size:12px; color:#64748b; font-weight:600;">Paketsumma</div>
                   <div class="bundle-final-price">${totalSum.toLocaleString('sv-SE')} kr</div>
                 `}
                 <button class="bundle-buy-all-btn" onclick="openBundleModal('${pkg.id}')">
-                  🛒 Köp hela paketet
+                  Köp hela paketet
                 </button>
               </div>
             </div>
@@ -1568,7 +1565,7 @@
                 Inkluderar samtliga ${pkg.products.length} artiklar med 100% garanterad passform för din bil.
               </div>
               <button class="bundle-buy-all-btn" onclick="openBundleModal('${pkg.id}')">
-                🛒 Lägg samtliga i varukorgen &mdash; ${finalPrice.toLocaleString('sv-SE')} kr ${hasDiscount ? '(10% rabatt)' : ''}
+                Lägg samtliga i varukorgen &mdash; ${finalPrice.toLocaleString('sv-SE')} kr ${hasDiscount ? '(10% rabatt)' : ''}
               </button>
             </div>
           `;
@@ -1578,7 +1575,7 @@
         document.getElementById('section-packages').style.display = 'none';
       }
 
-      // 2. Rendera Högtalare per Monteringsposition (COMPOSE & ETON)
+      // 2. Rendera Högtalare per Monteringsposition (COMPOSE, ETON & AXTON)
       const positionsContainer = document.getElementById('positions-container');
       positionsContainer.innerHTML = '';
       const positionsKeys = Object.keys(soundData.positions || {});
@@ -1596,7 +1593,7 @@
           const header = document.createElement('div');
           header.className = 'position-header';
           header.innerHTML = `
-            <span>📍 ${posName}</span>
+            <span>${posName}</span>
             <span class="position-count-badge">${posItems.length} kompatibla alternativ</span>
           `;
 
@@ -1614,7 +1611,7 @@
                 const adUrl = ad.url || `https://dbakuten.se/sv/products/${ad.slug}`;
                 rows += `
                   <div class="adapter-row">
-                    <span>🔧 <strong>${ad.name}</strong> (${ad.price ? ad.price + ' kr' : 'Adapter'})</span>
+                    <span><strong>${ad.name}</strong> (${ad.price ? ad.price + ' kr' : 'Adapter'})</span>
                     <a href="${adUrl}" target="_blank" rel="noopener" class="adapter-link-btn">Köp adapter ↗</a>
                   </div>
                 `;
@@ -1844,7 +1841,7 @@
       const banner = document.getElementById('modal-discount-banner');
       if (hasDiscount) {
         banner.style.display = 'flex';
-        banner.innerHTML = `🎉 <strong>10% Paketrabatt aktiverad!</strong> Du sparar ${discountAmount.toLocaleString('sv-SE')} kr eftersom paketet innehåller ${selectedCount} artiklar.`;
+        banner.innerHTML = `<strong>10% Paketrabatt aktiverad!</strong> Du sparar ${discountAmount.toLocaleString('sv-SE')} kr eftersom paketet innehåller ${selectedCount} artiklar.`;
       } else {
         banner.style.display = 'none';
       }
@@ -1852,7 +1849,7 @@
       const submitBtn = document.getElementById('modal-submit-btn');
       submitBtn.disabled = selectedCount === 0;
       submitBtn.style.background = 'linear-gradient(135deg, #2563eb, #1d4ed8)';
-      submitBtn.innerHTML = `🛒 Lägg ${selectedCount} artiklar i varukorgen &mdash; ${finalPrice.toLocaleString('sv-SE')} kr`;
+      submitBtn.innerHTML = `Lägg ${selectedCount} artiklar i varukorgen &mdash; ${finalPrice.toLocaleString('sv-SE')} kr`;
     }
 
     function closeBundleModal() {
@@ -1913,7 +1910,7 @@
       // 3. Bekräfta i UI
       const submitBtn = document.getElementById('modal-submit-btn');
       submitBtn.style.background = 'linear-gradient(135deg, #16a34a, #15803d)';
-      submitBtn.innerHTML = `✅ Alla ${selectedProducts.length} artiklar har lagts till i varukorgen!`;
+      submitBtn.innerHTML = `✓ Alla ${selectedProducts.length} artiklar har lagts till i varukorgen`;
 
       setTimeout(() => {
         submitBtn.innerHTML = `✓ Gå till Varukorgen / Kassan på dBAkuten ↗`;
@@ -1948,7 +1945,7 @@
       <div class="modal-subtitle" id="modal-package-desc">Beskrivning</div>
 
       <div class="modal-discount-banner" id="modal-discount-banner">
-        🎉 <strong>10% Paketrabatt aktiverad!</strong> Du sparar rabatt på detta paket.
+        <strong>10% Paketrabatt aktiverad!</strong> Du sparar rabatt på detta paket.
       </div>
 
       <div style="font-size: 13px; font-weight: 700; color: #475569; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">
@@ -1975,7 +1972,7 @@
 
       <div class="modal-actions">
         <button class="modal-submit-btn" id="modal-submit-btn" onclick="submitBundleToCart()">
-          🛒 Lägg samtliga artiklar i varukorgen på dBAkuten
+          Lägg samtliga artiklar i varukorgen på dBAkuten
         </button>
         <button class="modal-secondary-btn" onclick="openAllSelectedTabs()">
           Öppna samtliga artiklar på dBAkuten i nya flikar ↗
