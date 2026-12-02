@@ -1055,7 +1055,7 @@
     }
 
     .stock-in { color: #16a34a; }
-    .stock-out { color: #ea580c; }
+    .stock-out { color: #334155; }
 
     .buy-btn {
       height: 40px;
@@ -1441,8 +1441,8 @@
       const priceDisplay = item.price ? `${Number(item.price).toLocaleString('sv-SE')} kr` : 'Se pris i butik';
       const inStock = item.stock > 0;
       const stockDisplay = inStock
-        ? `<span class="stock-indicator stock-in">Finns i lager (${item.stock} st)</span>`
-        : `<span class="stock-indicator stock-out">Beställningsvara</span>`;
+        ? `<span class="stock-indicator stock-in">✓ Finns i lager (${item.stock} st)</span>`
+        : `<span class="stock-indicator stock-out"><span style="color:#16a34a;">✓</span> Hos leverantör 3+ dagar</span>`;
 
       const productUrl = item.url || `https://dbakuten.se/sv/products/${item.slug}`;
 
