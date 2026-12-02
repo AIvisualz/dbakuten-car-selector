@@ -1848,6 +1848,7 @@
 
       const submitBtn = document.getElementById('modal-submit-btn');
       submitBtn.disabled = selectedCount === 0;
+      submitBtn.onclick = submitBundleToCart;
       submitBtn.style.background = 'linear-gradient(135deg, #2563eb, #1d4ed8)';
       submitBtn.innerHTML = `Lägg ${selectedCount} artiklar i varukorgen &mdash; ${finalPrice.toLocaleString('sv-SE')} kr`;
     }
@@ -1855,6 +1856,19 @@
     function closeBundleModal() {
       document.getElementById('bundle-modal').classList.remove('open');
     }
+
+    // Lyssna på svar från dBAkutens varukorgsbrygga (när inbäddad på dbakuten.se)
+    window.addEventListener('message', (event) => {
+      if (event.data && event.data.type === 'DBAKUTEN_BUNDLE_ADDED') {
+        const submitBtn = document.getElementById('modal-submit-btn');
+        if (!submitBtn) return;
+        submitBtn.style.background = 'linear-gradient(135deg, #16a34a, #15803d)';
+        submitBtn.innerHTML = `✓ Gå till Kassan på dBAkuten ↗`;
+        submitBtn.onclick = () => {
+          window.top.location.href = 'https://dbakuten.se/sv/checkout';
+        };
+      }
+    });
 
     function submitBundleToCart() {
       if (!currentModalPackage) return;
@@ -1869,15 +1883,19 @@
 
       if (selectedProducts.length === 0) return;
 
-      // 1. Skicka cross-domain message till dBAkuten
+      const isEmbedded = window.self !== window.top;
+
+      // 1. Skicka cross-domain message till dBAkutens brygga (när inbäddad i Nyehandel)
       const cartPayload = {
         type: 'DBAKUTEN_ADD_BUNDLE',
         package_id: currentModalPackage.id,
         package_name: currentModalPackage.name,
         discount_percent: selectedProducts.length >= 3 ? 10 : 0,
+        coupon_code: selectedProducts.length >= 3 ? 'PAKET10' : null,
         items: selectedProducts.map(p => ({
-          product_variant_id: p.variant_id,
+          product_variant_id: p.variant_id || null,
           sku: p.sku,
+          slug: p.slug,
           name: p.name,
           price: p.price,
           quantity: 1,
@@ -1885,11 +1903,13 @@
         }))
       };
 
-      try {
-        window.parent.postMessage(cartPayload, '*');
-      } catch (e) {}
+      if (isEmbedded) {
+        try {
+          window.parent.postMessage(cartPayload, '*');
+        } catch (e) {}
+      }
 
-      // 2. Om window.parent.storeVue eller window.storeVue finns
+      // 2. Om window.parent.storeVue eller window.storeVue finns direkt (same-origin)
       try {
         const parentVue = window.parent?.storeVue || window.storeVue;
         if (parentVue?.$store) {
@@ -1898,26 +1918,33 @@
               parentVue.$store.dispatch('cart/addVariant', {
                 product_variant_id: p.variant_id,
                 quantity: 1,
+                show_cart: false,
                 redirect_on_fail: false
               });
             }
           });
         }
       } catch (e) {
-        console.log('Cross-origin parent frame');
+        // Cross-origin parent frame — hanteras av bryggan på dbakuten.se
       }
 
-      // 3. Bekräfta i UI
+      // 3. Bekräfta i UI med korrekt kassa-URL (https://dbakuten.se/sv/checkout)
       const submitBtn = document.getElementById('modal-submit-btn');
       submitBtn.style.background = 'linear-gradient(135deg, #16a34a, #15803d)';
-      submitBtn.innerHTML = `✓ Alla ${selectedProducts.length} artiklar har lagts till i varukorgen`;
+      submitBtn.innerHTML = isEmbedded
+        ? `✓ Lägger till ${selectedProducts.length} artiklar i varukorgen...`
+        : `✓ Paket klart – Gå till Kassan på dBAkuten ↗`;
 
       setTimeout(() => {
-        submitBtn.innerHTML = `✓ Gå till Varukorgen / Kassan på dBAkuten ↗`;
+        submitBtn.innerHTML = `✓ Gå till Kassan på dBAkuten ↗`;
         submitBtn.onclick = () => {
-          window.open('https://dbakuten.se/cart', '_blank');
+          if (isEmbedded) {
+            window.top.location.href = 'https://dbakuten.se/sv/checkout';
+          } else {
+            window.open('https://dbakuten.se/sv/checkout', '_blank');
+          }
         };
-      }, 1500);
+      }, isEmbedded ? 1200 : 100);
     }
 
     function openAllSelectedTabs() {
