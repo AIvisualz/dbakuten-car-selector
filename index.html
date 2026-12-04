@@ -45,6 +45,8 @@
       line-height: 1.5;
       padding: 24px 16px;
       -webkit-font-smoothing: antialiased;
+      position: relative;
+      overflow-x: clip;
     }
 
     .container {
@@ -445,11 +447,34 @@
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.2s ease;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
     }
 
     .modal-backdrop.open {
       opacity: 1;
       pointer-events: auto;
+    }
+
+    /* Iframe-inbäddat läge: lås ALDRIG touch-scroll på mobil */
+    .modal-backdrop.embedded-mode {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      min-height: 100%;
+      align-items: flex-start;
+      overflow: visible;
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      background: rgba(15, 23, 42, 0.62);
+      touch-action: pan-y;
+    }
+
+    .modal-backdrop.embedded-mode .modal-card {
+      max-height: none;
+      overflow: visible;
     }
 
     .modal-card {
@@ -463,7 +488,25 @@
       border: 1px solid #e2e8f0;
       padding: 28px;
       position: relative;
+      display: flex;
+      flex-direction: column;
       animation: modalSlide 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .modal-items-heading {
+      font-size: 13px;
+      font-weight: 700;
+      color: #475569;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .modal-item-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
     }
 
     @keyframes modalSlide {
@@ -1119,6 +1162,217 @@
       font-size: 14px;
       max-width: 480px;
       margin: 0 auto;
+    }
+
+    /* Mobilanpassning (≤ 640px) */
+    @media (max-width: 640px) {
+      body {
+        padding: 12px 10px;
+      }
+
+      .trust-strip {
+        gap: 6px 14px;
+        font-size: 12px;
+        padding: 8px 10px;
+      }
+
+      .selector-card {
+        padding: 16px 14px;
+        margin-bottom: 20px;
+      }
+
+      .quick-search-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .active-car-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 14px;
+      }
+
+      .section-heading {
+        font-size: 17px;
+      }
+
+      .package-box {
+        padding: 14px 12px;
+      }
+
+      .package-header {
+        gap: 10px;
+      }
+
+      .bundle-price-box {
+        width: 100%;
+        align-items: flex-start;
+        text-align: left;
+      }
+
+      .bundle-buy-all-btn {
+        width: 100%;
+        white-space: normal;
+        text-align: center;
+        line-height: 1.3;
+        padding: 12px 14px;
+      }
+
+      .package-table th,
+      .package-table td {
+        padding: 8px 6px;
+        font-size: 12px;
+      }
+
+      .package-table th:nth-child(2),
+      .package-table td:nth-child(2) {
+        display: none;
+      }
+
+      .package-prod-img {
+        width: 34px;
+        height: 34px;
+      }
+
+      .position-body {
+        grid-template-columns: 1fr;
+        padding: 12px;
+      }
+
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+
+      /* Mobiloptimerad Paket-modal: Visa pris + Köp-knapp direkt högst upp så den aldrig hamnar utanför skärmen */
+      .modal-backdrop {
+        padding: 10px;
+        align-items: flex-start;
+      }
+
+      .modal-card {
+        padding: 16px 14px;
+        border-radius: 16px;
+        max-height: none;
+      }
+
+      .modal-close-btn {
+        top: 12px;
+        right: 12px;
+        width: 34px;
+        height: 34px;
+        font-size: 16px;
+      }
+
+      .modal-header-block {
+        order: 1;
+      }
+
+      .modal-summary-box {
+        order: 2;
+        padding: 10px 12px;
+        margin-bottom: 10px;
+      }
+
+      #modal-bridge-notice {
+        order: 3;
+      }
+
+      .modal-actions {
+        order: 4;
+        margin-bottom: 14px;
+      }
+
+      .modal-items-section {
+        order: 5;
+      }
+
+      .modal-package-badge {
+        font-size: 10px;
+        padding: 3px 8px;
+        margin-bottom: 6px;
+      }
+
+      .modal-title {
+        font-size: 17px;
+        padding-right: 36px;
+        margin-bottom: 3px;
+      }
+
+      .modal-subtitle {
+        font-size: 12px;
+        margin-bottom: 10px;
+      }
+
+      .modal-discount-banner {
+        padding: 8px 10px;
+        font-size: 12px;
+        margin-bottom: 10px;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+
+      .modal-summary-line {
+        font-size: 12px;
+        margin-bottom: 4px;
+      }
+
+      .modal-summary-line.total {
+        font-size: 16px;
+        padding-top: 8px;
+        margin-top: 6px;
+      }
+
+      .modal-submit-btn {
+        padding: 13px 12px;
+        font-size: 14px;
+        line-height: 1.25;
+      }
+
+      .modal-items-heading {
+        font-size: 11px;
+        margin-bottom: 6px;
+      }
+
+      .modal-items-list {
+        gap: 8px;
+        margin-bottom: 4px;
+      }
+
+      .modal-item-row {
+        padding: 9px 10px;
+        gap: 8px;
+      }
+
+      .modal-item-img {
+        width: 36px;
+        height: 36px;
+      }
+
+      .modal-item-title {
+        font-size: 12px;
+        white-space: normal;
+        line-height: 1.25;
+      }
+
+      .modal-item-meta {
+        font-size: 10px;
+      }
+
+      .modal-item-right {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 4px;
+      }
+
+      .modal-item-price {
+        font-size: 13px;
+      }
+
+      .modal-row-buy-btn {
+        padding: 4px 8px !important;
+        font-size: 11px !important;
+      }
     }
   </style>
 </head>
@@ -1825,7 +2079,7 @@
               <span>Art: ${p.sku}</span> • <span>${p.category || 'Komponent'}</span>
             </div>
           </div>
-          <div style="display:flex; align-items:center; gap:10px; flex-shrink:0;">
+          <div class="modal-item-right">
             <div class="modal-item-price">${p.price ? Number(p.price).toLocaleString('sv-SE') + ' kr' : 'Ingår'}</div>
             <a href="${pUrl}" target="_blank" rel="noopener" class="adapter-link-btn modal-row-buy-btn" style="padding:6px 10px; font-size:12px;" onclick="this.textContent='✓ Öppnad'; this.style.color='#16a34a'; this.style.borderColor='#bbf7d0'; this.style.background='#f0fdf4';">Köp del ↗</a>
           </div>
@@ -1835,30 +2089,36 @@
 
       updateModalTotals();
 
-      // Placera modalen exakt där användaren klickade när bilsökaren ligger inbäddad i en hög iframe!
+      // Placera modalen exakt där användaren klickade när bilsökaren ligger inbäddad i en hög iframe – utan att låsa scroll på mobil!
       const backdrop = document.getElementById('bundle-modal');
       const card = backdrop.querySelector('.modal-card');
-      if (window.self !== window.top && card) {
-        backdrop.style.alignItems = 'flex-start';
-        backdrop.style.overflowY = 'auto';
-        card.style.maxHeight = 'none';
-        let topOffset = 40;
-        if (clickEvent && typeof clickEvent.clientY === 'number') {
-          topOffset = Math.max(24, clickEvent.clientY - 220);
+      const isEmbedded = window.self !== window.top;
+      const isMobile = window.innerWidth <= 640;
+
+      if (isEmbedded && card) {
+        backdrop.classList.add('embedded-mode');
+        let clickY = 120;
+        if (clickEvent && typeof clickEvent.clientY === 'number' && clickEvent.clientY > 0) {
+          clickY = clickEvent.clientY;
         } else if (clickEvent?.currentTarget) {
-          topOffset = Math.max(24, clickEvent.currentTarget.getBoundingClientRect().top - 220);
+          clickY = clickEvent.currentTarget.getBoundingClientRect().top;
         }
-        // Se till att modalen inte hamnar nedanför iframens botten
-        const maxTop = Math.max(24, document.documentElement.scrollHeight - 720);
-        card.style.marginTop = Math.min(topOffset, maxTop) + 'px';
-        card.style.marginBottom = '40px';
+        const offsetAboveClick = isMobile ? 120 : 220;
+        const topOffset = Math.max(12, Math.round(clickY - offsetAboveClick));
+        card.style.marginTop = topOffset + 'px';
+        card.style.marginBottom = '32px';
       } else if (card) {
-        backdrop.style.alignItems = 'center';
-        card.style.marginTop = '0';
-        card.style.maxHeight = '90vh';
+        backdrop.classList.remove('embedded-mode');
+        card.style.marginTop = isMobile ? '12px' : '0';
+        card.style.marginBottom = isMobile ? '24px' : '0';
       }
 
       backdrop.classList.add('open');
+
+      if (isEmbedded) {
+        requestAnimationFrame(() => notifyParentHeight(true));
+        setTimeout(() => notifyParentHeight(true), 120);
+      }
     }
 
     function updateModalTotals() {
@@ -1901,7 +2161,11 @@
     }
 
     function closeBundleModal() {
-      document.getElementById('bundle-modal').classList.remove('open');
+      const backdrop = document.getElementById('bundle-modal');
+      backdrop.classList.remove('open');
+      if (window.self !== window.top) {
+        requestAnimationFrame(() => notifyParentHeight(true));
+      }
     }
 
     // Kontrollera om dBAkutens varukorgsbrygga är aktiv på föräldrasidan
@@ -2038,14 +2302,22 @@
       showBridgeFallbackNotice('Direkt 1-klicks varukorg fungerar när bilsökaren ligger inbäddad på dBAkuten.se (webbläsare blockerar varukorgsanrop från extern förhandsgranskning). Klicka på de blå "Köp del ↗"-knapparna vid varje artikel ovan för att öppna dem direkt i butiken.');
     }
 
-    // Skicka exakt innehållshöjd (.container) till föräldrasidan på dbakuten.se (utan feedback-loop!)
+    // Skicka exakt innehållshöjd (.container + ev. öppen modal) till föräldrasidan på dbakuten.se (utan feedback-loop!)
     let lastSentHeight = 0;
-    function notifyParentHeight() {
+    function notifyParentHeight(force) {
       if (window.self === window.top) return;
       try {
         const container = document.querySelector('.container');
-        const h = container ? Math.ceil(container.getBoundingClientRect().height + 56) : 900;
-        if (Math.abs(h - lastSentHeight) > 8) {
+        let h = container ? Math.ceil(container.getBoundingClientRect().height + 56) : 900;
+        const backdrop = document.getElementById('bundle-modal');
+        if (backdrop && backdrop.classList.contains('open')) {
+          const card = backdrop.querySelector('.modal-card');
+          if (card) {
+            const modalBottom = Math.ceil(card.offsetTop + card.offsetHeight + 48);
+            if (modalBottom > h) h = modalBottom;
+          }
+        }
+        if (force || Math.abs(h - lastSentHeight) > 8) {
           lastSentHeight = h;
           window.parent.postMessage({ type: 'DBAKUTEN_RESIZE', height: h }, '*');
         }
@@ -2053,10 +2325,10 @@
     }
     if (window.ResizeObserver) {
       const containerEl = document.querySelector('.container');
-      if (containerEl) new ResizeObserver(notifyParentHeight).observe(containerEl);
+      if (containerEl) new ResizeObserver(() => notifyParentHeight(false)).observe(containerEl);
     }
-    window.addEventListener('load', notifyParentHeight);
-    setTimeout(notifyParentHeight, 600);
+    window.addEventListener('load', () => notifyParentHeight(true));
+    setTimeout(() => notifyParentHeight(true), 600);
 
     init();
   </script>
@@ -2065,19 +2337,23 @@
   <div class="modal-backdrop" id="bundle-modal" onclick="if(event.target===this) closeBundleModal()">
     <div class="modal-card">
       <button class="modal-close-btn" onclick="closeBundleModal()" aria-label="Stäng">✕</button>
-      <div class="modal-package-badge">Komplett Modellanpassat Paket</div>
-      <h3 class="modal-title" id="modal-package-title">Paketnamn</h3>
-      <div class="modal-subtitle" id="modal-package-desc">Beskrivning</div>
+      <div class="modal-header-block">
+        <div class="modal-package-badge">Komplett Modellanpassat Paket</div>
+        <h3 class="modal-title" id="modal-package-title">Paketnamn</h3>
+        <div class="modal-subtitle" id="modal-package-desc">Beskrivning</div>
 
-      <div class="modal-discount-banner" id="modal-discount-banner">
-        <strong>10% Paketrabatt aktiverad!</strong> Du sparar rabatt på detta paket.
+        <div class="modal-discount-banner" id="modal-discount-banner">
+          <strong>10% Paketrabatt aktiverad!</strong> Du sparar rabatt på detta paket.
+        </div>
       </div>
 
-      <div style="font-size: 13px; font-weight: 700; color: #475569; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">
-        Ingående artiklar i paketet:
-      </div>
-      <div class="modal-items-list" id="modal-items-list">
-        <!-- Genereras dynamiskt -->
+      <div class="modal-items-section">
+        <div class="modal-items-heading">
+          Ingående artiklar i paketet:
+        </div>
+        <div class="modal-items-list" id="modal-items-list">
+          <!-- Genereras dynamiskt -->
+        </div>
       </div>
 
       <div class="modal-summary-box">
