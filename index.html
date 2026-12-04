@@ -1559,7 +1559,7 @@
                   <div style="font-size:12px; color:#64748b; font-weight:600;">Paketsumma</div>
                   <div class="bundle-final-price">${totalSum.toLocaleString('sv-SE')} kr</div>
                 `}
-                <button class="bundle-buy-all-btn" onclick="openBundleModal('${pkg.id}')">
+                <button class="bundle-buy-all-btn" onclick="openBundleModal('${pkg.id}', event)">
                   Köp hela paketet
                 </button>
               </div>
@@ -1581,7 +1581,7 @@
               <div class="package-footer-info">
                 Inkluderar samtliga ${pkg.products.length} artiklar med 100% garanterad passform för din bil.
               </div>
-              <button class="bundle-buy-all-btn" onclick="openBundleModal('${pkg.id}')">
+              <button class="bundle-buy-all-btn" onclick="openBundleModal('${pkg.id}', event)">
                 Lägg samtliga i varukorgen &mdash; ${finalPrice.toLocaleString('sv-SE')} kr ${hasDiscount ? '(10% rabatt)' : ''}
               </button>
             </div>
@@ -1798,7 +1798,7 @@
     // Modal & Paket-varukorg Hantering
     let currentModalPackage = null;
 
-    function openBundleModal(pkgId) {
+    function openBundleModal(pkgId, clickEvent) {
       const pkg = window.currentPackagesMap?.get(pkgId);
       if (!pkg) return;
       currentModalPackage = pkg;
@@ -1834,7 +1834,31 @@
       });
 
       updateModalTotals();
-      document.getElementById('bundle-modal').classList.add('open');
+
+      // Placera modalen exakt där användaren klickade när bilsökaren ligger inbäddad i en hög iframe!
+      const backdrop = document.getElementById('bundle-modal');
+      const card = backdrop.querySelector('.modal-card');
+      if (window.self !== window.top && card) {
+        backdrop.style.alignItems = 'flex-start';
+        backdrop.style.overflowY = 'auto';
+        card.style.maxHeight = 'none';
+        let topOffset = 40;
+        if (clickEvent && typeof clickEvent.clientY === 'number') {
+          topOffset = Math.max(24, clickEvent.clientY - 220);
+        } else if (clickEvent?.currentTarget) {
+          topOffset = Math.max(24, clickEvent.currentTarget.getBoundingClientRect().top - 220);
+        }
+        // Se till att modalen inte hamnar nedanför iframens botten
+        const maxTop = Math.max(24, document.documentElement.scrollHeight - 720);
+        card.style.marginTop = Math.min(topOffset, maxTop) + 'px';
+        card.style.marginBottom = '40px';
+      } else if (card) {
+        backdrop.style.alignItems = 'center';
+        card.style.marginTop = '0';
+        card.style.maxHeight = '90vh';
+      }
+
+      backdrop.classList.add('open');
     }
 
     function updateModalTotals() {
