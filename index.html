@@ -1789,6 +1789,9 @@
       document.getElementById('modal-package-title').textContent = pkg.name;
       document.getElementById('modal-package-desc').textContent = `${pkg.description} • Passar ${selectedMake || ''} ${selectedModel || ''} ${selectedGen ? '(' + selectedGen + ')' : ''}`;
 
+      const noticeEl = document.getElementById('modal-bridge-notice');
+      if (noticeEl) noticeEl.style.display = 'none';
+
       const listEl = document.getElementById('modal-items-list');
       listEl.innerHTML = '';
 
@@ -1802,10 +1805,13 @@
           <div class="modal-item-info">
             <div class="modal-item-title">${p.name}</div>
             <div class="modal-item-meta">
-              <span>Art: ${p.sku}</span> • <span>${p.category || 'Komponent'}</span> • <a href="${pUrl}" target="_blank" rel="noopener" style="color:var(--primary); text-decoration:none; font-weight:600;">Visa artikel ↗</a>
+              <span>Art: ${p.sku}</span> • <span>${p.category || 'Komponent'}</span>
             </div>
           </div>
-          <div class="modal-item-price">${p.price ? Number(p.price).toLocaleString('sv-SE') + ' kr' : 'Ingår'}</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-shrink:0;">
+            <div class="modal-item-price">${p.price ? Number(p.price).toLocaleString('sv-SE') + ' kr' : 'Ingår'}</div>
+            <a href="${pUrl}" target="_blank" rel="noopener" class="adapter-link-btn modal-row-buy-btn" style="padding:6px 10px; font-size:12px;" onclick="this.textContent='✓ Öppnad'; this.style.color='#16a34a'; this.style.borderColor='#bbf7d0'; this.style.background='#f0fdf4';">Köp del ↗</a>
+          </div>
         `;
         listEl.appendChild(row);
       });
@@ -1857,20 +1863,59 @@
       document.getElementById('bundle-modal').classList.remove('open');
     }
 
-    // Lyssna på svar från dBAkutens varukorgsbrygga (när inbäddad på dbakuten.se)
+    // Kontrollera om dBAkutens varukorgsbrygga är aktiv på föräldrasidan
+    let dbakutenBridgeReady = false;
+    let bridgeFallbackTimer = null;
+
+    if (window.self !== window.top) {
+      try {
+        window.parent.postMessage({ type: 'DBAKUTEN_BRIDGE_PING' }, '*');
+      } catch (e) {}
+    }
+
     window.addEventListener('message', (event) => {
-      if (event.data && event.data.type === 'DBAKUTEN_BUNDLE_ADDED') {
+      if (!event.data) return;
+      if (event.data.type === 'DBAKUTEN_BRIDGE_READY') {
+        dbakutenBridgeReady = true;
+      }
+      if (event.data.type === 'DBAKUTEN_BUNDLE_ADDED') {
+        if (bridgeFallbackTimer) { clearTimeout(bridgeFallbackTimer); bridgeFallbackTimer = null; }
         const submitBtn = document.getElementById('modal-submit-btn');
         if (!submitBtn) return;
+        const addedCount = event.data.added || 0;
+        submitBtn.disabled = false;
         submitBtn.style.background = 'linear-gradient(135deg, #16a34a, #15803d)';
-        submitBtn.innerHTML = `✓ Gå till Kassan på dBAkuten ↗`;
+        submitBtn.innerHTML = `✓ ${addedCount} artiklar tillagda – Gå till Kassan ↗`;
         submitBtn.onclick = () => {
           window.top.location.href = 'https://dbakuten.se/sv/checkout';
         };
       }
+      if (event.data.type === 'DBAKUTEN_BUNDLE_ERROR') {
+        if (bridgeFallbackTimer) { clearTimeout(bridgeFallbackTimer); bridgeFallbackTimer = null; }
+        showBridgeFallbackNotice('Kunde inte lägga till alla artiklar automatiskt. Klicka på "Köp del ↗" vid respektive artikel ovan.');
+      }
     });
 
-    function submitBundleToCart() {
+    function showBridgeFallbackNotice(msg) {
+      const noticeEl = document.getElementById('modal-bridge-notice');
+      if (noticeEl) {
+        noticeEl.innerHTML = `⚠️ ${msg}`;
+        noticeEl.style.display = 'block';
+      }
+      const submitBtn = document.getElementById('modal-submit-btn');
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.style.background = 'linear-gradient(135deg, #2563eb, #1d4ed8)';
+      }
+      // Lyft fram "Köp del"-knapparna i listan
+      document.querySelectorAll('.modal-row-buy-btn').forEach(btn => {
+        btn.style.background = '#2563eb';
+        btn.style.color = '#ffffff';
+        btn.style.borderColor = '#2563eb';
+      });
+    }
+
+    async function submitBundleToCart() {
       if (!currentModalPackage) return;
       const checkboxes = document.querySelectorAll('.modal-item-checkbox');
       const selectedProducts = [];
@@ -1883,81 +1928,73 @@
 
       if (selectedProducts.length === 0) return;
 
+      const submitBtn = document.getElementById('modal-submit-btn');
       const isEmbedded = window.self !== window.top;
 
-      // 1. Skicka cross-domain message till dBAkutens brygga (när inbäddad i Nyehandel)
-      const cartPayload = {
-        type: 'DBAKUTEN_ADD_BUNDLE',
-        package_id: currentModalPackage.id,
-        package_name: currentModalPackage.name,
-        discount_percent: selectedProducts.length >= 3 ? 10 : 0,
-        coupon_code: selectedProducts.length >= 3 ? 'PAKET10' : null,
-        items: selectedProducts.map(p => ({
-          product_variant_id: p.variant_id || null,
-          sku: p.sku,
-          slug: p.slug,
-          name: p.name,
-          price: p.price,
-          quantity: 1,
-          url: p.url
-        }))
-      };
-
-      if (isEmbedded) {
-        try {
-          window.parent.postMessage(cartPayload, '*');
-        } catch (e) {}
-      }
-
-      // 2. Om window.parent.storeVue eller window.storeVue finns direkt (same-origin)
+      // 1. Om same-origin direkt på dbakuten.se (window.storeVue finns direkt)
       try {
         const parentVue = window.parent?.storeVue || window.storeVue;
         if (parentVue?.$store) {
-          selectedProducts.forEach(p => {
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = `Lägger till ${selectedProducts.length} artiklar i varukorgen...`;
+          let added = 0;
+          for (const p of selectedProducts) {
             if (p.variant_id) {
-              parentVue.$store.dispatch('cart/addVariant', {
+              await parentVue.$store.dispatch('cart/addVariant', {
                 product_variant_id: p.variant_id,
                 quantity: 1,
                 show_cart: false,
                 redirect_on_fail: false
               });
+              added++;
             }
-          });
+          }
+          if (added > 0) {
+            submitBtn.disabled = false;
+            submitBtn.style.background = 'linear-gradient(135deg, #16a34a, #15803d)';
+            submitBtn.innerHTML = `✓ ${added} artiklar tillagda – Gå till Kassan ↗`;
+            submitBtn.onclick = () => { window.top.location.href = 'https://dbakuten.se/sv/checkout'; };
+            return;
+          }
         }
-      } catch (e) {
-        // Cross-origin parent frame — hanteras av bryggan på dbakuten.se
+      } catch (e) {}
+
+      // 2. Om inbäddad i iframe på dbakuten.se – skicka till varukorgsbryggan och invänta riktig bekräftelse!
+      if (isEmbedded) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = `Lägger till ${selectedProducts.length} artiklar i varukorgen...`;
+        const cartPayload = {
+          type: 'DBAKUTEN_ADD_BUNDLE',
+          package_id: currentModalPackage.id,
+          package_name: currentModalPackage.name,
+          discount_percent: selectedProducts.length >= 3 ? 10 : 0,
+          coupon_code: selectedProducts.length >= 3 ? 'PAKET10' : null,
+          items: selectedProducts.map(p => ({
+            product_variant_id: p.variant_id || null,
+            sku: p.sku,
+            slug: p.slug,
+            name: p.name,
+            price: p.price,
+            quantity: 1,
+            url: p.url
+          }))
+        };
+        try {
+          window.parent.postMessage(cartPayload, '*');
+        } catch (e) {}
+
+        // Om bryggan på dbakuten.se inte svarar inom 3 sekunder, visa ärlig instruktion (aldrig falsk grön knapp!)
+        if (bridgeFallbackTimer) clearTimeout(bridgeFallbackTimer);
+        bridgeFallbackTimer = setTimeout(() => {
+          submitBtn.innerHTML = `Lägg ${selectedProducts.length} artiklar i varukorgen`;
+          showBridgeFallbackNotice('Varukorgsbryggan svarade inte. Kontrollera att bryggskriptet från nyehandel_embed_snippet.html är inlagt på sidan i Nyehandel – eller klicka "Köp del ↗" vid varje artikel ovan.');
+        }, 3000);
+        return;
       }
 
-      // 3. Bekräfta i UI med korrekt kassa-URL (https://dbakuten.se/sv/checkout)
-      const submitBtn = document.getElementById('modal-submit-btn');
-      submitBtn.style.background = 'linear-gradient(135deg, #16a34a, #15803d)';
-      submitBtn.innerHTML = isEmbedded
-        ? `✓ Lägger till ${selectedProducts.length} artiklar i varukorgen...`
-        : `✓ Paket klart – Gå till Kassan på dBAkuten ↗`;
-
-      setTimeout(() => {
-        submitBtn.innerHTML = `✓ Gå till Kassan på dBAkuten ↗`;
-        submitBtn.onclick = () => {
-          if (isEmbedded) {
-            window.top.location.href = 'https://dbakuten.se/sv/checkout';
-          } else {
-            window.open('https://dbakuten.se/sv/checkout', '_blank');
-          }
-        };
-      }, isEmbedded ? 1200 : 100);
-    }
-
-    function openAllSelectedTabs() {
-      if (!currentModalPackage) return;
-      const checkboxes = document.querySelectorAll('.modal-item-checkbox');
-      checkboxes.forEach(cb => {
-        if (cb.checked) {
-          const idx = parseInt(cb.dataset.idx, 10);
-          const p = currentModalPackage.products[idx];
-          const pUrl = p.url || `https://dbakuten.se/sv/products/${p.slug}`;
-          window.open(pUrl, '_blank');
-        }
-      });
+      // 3. Fristående läge (t.ex. direkt på github.io utanför dbakuten.se)
+      // Webbläsare blockerar direkt varukorgskoppling mellan olika domäner – visa ärlig info & framhäv Köp del-knapparna!
+      showBridgeFallbackNotice('Direkt 1-klicks varukorg fungerar när bilsökaren ligger inbäddad på dBAkuten.se (webbläsare blockerar varukorgsanrop från extern förhandsgranskning). Klicka på de blå "Köp del ↗"-knapparna vid varje artikel ovan för att öppna dem direkt i butiken.');
     }
 
     init();
@@ -1997,12 +2034,11 @@
         </div>
       </div>
 
+      <div id="modal-bridge-notice" style="display:none; background:#fffbeb; border:1px solid #fde68a; color:#92400e; border-radius:10px; padding:12px 14px; font-size:13px; line-height:1.45; margin-bottom:14px;"></div>
+
       <div class="modal-actions">
         <button class="modal-submit-btn" id="modal-submit-btn" onclick="submitBundleToCart()">
           Lägg samtliga artiklar i varukorgen på dBAkuten
-        </button>
-        <button class="modal-secondary-btn" onclick="openAllSelectedTabs()">
-          Öppna samtliga artiklar på dBAkuten i nya flikar ↗
         </button>
       </div>
     </div>
