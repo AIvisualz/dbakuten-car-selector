@@ -52,40 +52,52 @@
       margin: 0 auto;
     }
 
-    /* Header */
+    /* Header & Hero Banner */
     .header-section {
-      text-align: center;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
-    .brand-logo {
+    .hero-banner-wrap {
+      width: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 1px solid #e2e8f0;
+      background: #eff6ff;
+      margin-bottom: 14px;
+    }
+
+    .hero-banner-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 8px 24px;
+      padding: 10px 16px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .trust-strip span {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-weight: 800;
-      font-size: 26px;
-      color: #0f172a;
-      letter-spacing: -0.5px;
-      margin-bottom: 8px;
     }
 
-    .brand-logo span {
+    .trust-check {
       color: var(--primary);
-    }
-
-    .page-title {
-      font-size: 32px;
       font-weight: 800;
-      color: var(--text);
-      letter-spacing: -0.7px;
-      margin-bottom: 8px;
-    }
-
-    .page-subtitle {
-      font-size: 15px;
-      color: var(--text-muted);
-      max-width: 680px;
-      margin: 0 auto;
     }
 
     /* Selector Card */
@@ -1114,11 +1126,16 @@
 
   <div class="container">
     
-    <!-- Top Header -->
+    <!-- Top Hero Banner -->
     <div class="header-section">
-      <div class="brand-logo">dBAkuten<span>.se</span></div>
-      <h1 class="page-title">Hitta modellanpassat ljud till din bil</h1>
-      <p class="page-subtitle">Välj bilmärke, modell och ljudsystem nedan för att se kompletta uppgraderingspaket, exakta högtalare per dörr och vilka adaptrar som krävs för din bil.</p>
+      <div class="hero-banner-wrap">
+        <img src="hero-banner.jpg" alt="Modellanpassade billjudstillbehör – Hitta rätt tillbehör för din bil" class="hero-banner-img">
+      </div>
+      <div class="trust-strip">
+        <span><span class="trust-check">✓</span> 100% modellanpassad passform</span>
+        <span><span class="trust-check">✓</span> Plug &amp; Play utan åverkan</span>
+        <span><span class="trust-check">✓</span> 10% paketrabatt vid 3+ artiklar</span>
+      </div>
     </div>
 
     <!-- 4-stegs Bilväljare -->
