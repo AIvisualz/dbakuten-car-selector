@@ -1383,7 +1383,7 @@
     <!-- Top Hero Banner -->
     <div class="header-section">
       <div class="hero-banner-wrap">
-        <img src="hero-banner.jpg" alt="Modellanpassade billjudstillbehör – Hitta rätt tillbehör för din bil" class="hero-banner-img">
+        <img src="hero-banner.jpg?v=2" alt="Modellanpassade paket – Färdiga paketlösningar Plug &amp; Play" class="hero-banner-img">
       </div>
       <div class="trust-strip">
         <span><span class="trust-check">✓</span> 100% modellanpassad passform</span>
@@ -1525,7 +1525,7 @@
 
     async function init() {
       try {
-        const res = await fetch('dbakuten_car_catalog.min.json?v=3.5.0&t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
+        const res = await fetch('dbakuten_car_catalog.min.json?v=3.6.0&t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
         catalog = await res.json();
         populateMakes();
       } catch (e) {
