@@ -1997,6 +1997,20 @@
       showBridgeFallbackNotice('Direkt 1-klicks varukorg fungerar när bilsökaren ligger inbäddad på dBAkuten.se (webbläsare blockerar varukorgsanrop från extern förhandsgranskning). Klicka på de blå "Köp del ↗"-knapparna vid varje artikel ovan för att öppna dem direkt i butiken.');
     }
 
+    // Skicka aktuell höjd till föräldrasidan på dbakuten.se så iframen anpassar höjden utan dubbel scrollist
+    function notifyParentHeight() {
+      if (window.self === window.top) return;
+      try {
+        const h = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight, 680);
+        window.parent.postMessage({ type: 'DBAKUTEN_RESIZE', height: h + 32 }, '*');
+      } catch (e) {}
+    }
+    if (window.ResizeObserver) {
+      new ResizeObserver(notifyParentHeight).observe(document.body);
+    }
+    window.addEventListener('load', notifyParentHeight);
+    setInterval(notifyParentHeight, 1200);
+
     init();
   </script>
 
