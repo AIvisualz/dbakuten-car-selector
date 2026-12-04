@@ -993,5 +993,145 @@
     "price": 990,
     "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4675/CFMK200-TES-1.jpg",
     "variant_id": 6182
+  },
+  {
+    "sku": "PP-EC 40",
+    "catalogKey": "PP-EC 40",
+    "id": 33215,
+    "variant_id": 6213,
+    "slug": "match-pp-ec-40",
+    "name": "MATCH PP-EC 40",
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/1/Product-224/PP-EC-40.jpg",
+    "price": 490
+  },
+  {
+    "sku": "HELIX NEXT V EIGHT DSP ULTIMATE",
+    "catalogKey": "HELIX NEXT V EIGHT DSP ULTIMATE",
+    "id": 31901,
+    "variant_id": 4946,
+    "slug": "helix-next-v-eight-dsp-ultimate",
+    "name": "HELIX NEXT V EIGHT DSP ULTIMATE",
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/6/Product-5511/HELIX-NEXT-V-EIGHT-DSP-ULTIMATE2.jpg",
+    "price": 13490
+  },
+  {
+    "sku": "K331019",
+    "catalogKey": "K331019",
+    "id": 33216,
+    "variant_id": 6214,
+    "slug": "ik-e101-svc2-mk2",
+    "name": "IK E10.1-SVC2 MK2",
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/7/Product-6056/HELIX-IMPACT-IK-E10-1-DVC2-MK2-Perspective.jpg",
+    "price": 2490
+  },
+  {
+    "sku": "PP-BMW 1.7RAM UP 8DSP",
+    "catalogKey": "PP-BMW 1.7RAM UP 8DSP",
+    "id": 32014,
+    "variant_id": 5054,
+    "slug": "match-pp-bmw-17ram-up-8dsp",
+    "name": "MATCH PP-BMW 1.7RAM UP 8DSP",
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4462/PP-BMW-1-7RAM-640-480-07-02-20.jpg",
+    "price": 990
+  },
+  {
+    "sku": "K331011",
+    "catalogKey": "K331011",
+    "id": 33217,
+    "variant_id": 6215,
+    "slug": "k-10e2",
+    "name": "K 10E.2",
+    "image_url": "https://www.audiotec-fischer.de/media/image/c9/28/bf/Helix_K10E2_1280x1280.png",
+    "price": 3490
+  },
+  {
+    "sku": "M141361",
+    "catalogKey": "M141361",
+    "id": 33218,
+    "variant_id": 6216,
+    "slug": "pp-up-4dsp-3-channel-out",
+    "name": "PP-UP 4DSP 3-Channel Out",
+    "image_url": "https://www.audiotec-fischer.de/media/image/g0/0a/61/Match_PPCable_1280x1280.png",
+    "price": 390
+  },
+  {
+    "sku": "H86127",
+    "catalogKey": "H86127",
+    "id": 33219,
+    "variant_id": 6217,
+    "slug": "pp-pac-76",
+    "name": "PP-PAC 76",
+    "image_url": "https://d3dnwnveix5428.cloudfront.net/eyJrZXkiOiJzdG9yZV9jZDgxMmI1Yi1lYjdlLTQ3MzYtYmFmNS1lNzFiMDk5MjQ1ZDBcL2ltYWdlc1wvQlFpNVB1cHZ0cmc3QlNGMTc3MTQwOTEwNS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0MDAsImhlaWdodCI6NDAwLCJmaXQiOiJpbnNpZGUifX19",
+    "price": 1190
+  },
+  {
+    "sku": "H86395",
+    "catalogKey": "H86395",
+    "id": 33220,
+    "variant_id": 6218,
+    "slug": "pp-ac-97a",
+    "name": "PP-AC 97a",
+    "image_url": "https://d3dnwnveix5428.cloudfront.net/eyJrZXkiOiJzdG9yZV9jZDgxMmI1Yi1lYjdlLTQ3MzYtYmFmNS1lNzFiMDk5MjQ1ZDBcL2ltYWdlc1wvQ1B4c0JDMURLUXA3ZTRFMTc3MTQwOTExMi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0MDAsImhlaWdodCI6NDAwLCJmaXQiOiJpbnNpZGUifX19",
+    "price": 390
+  },
+  {
+    "sku": "M130808",
+    "catalogKey": "M130808",
+    "id": 33221,
+    "variant_id": 6219,
+    "slug": "up-w8mb-s42-lhd",
+    "name": "UP W8MB-S4.2 LHD",
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/5/Product-4809/UP-W8MB-S4-3-Composing2.jpg",
+    "price": 4990
+  },
+  {
+    "sku": "M141319",
+    "catalogKey": "M141319",
+    "id": 33222,
+    "variant_id": 6220,
+    "slug": "pp-hym-18",
+    "name": "PP-HYM 1.8",
+    "image_url": "https://www.audiotec-fischer.de/media/image/e8/37/6c/Match_PP-HYM_1280x1280.png",
+    "price": 890
+  },
+  {
+    "sku": "M141320",
+    "catalogKey": "M141320",
+    "id": 33223,
+    "variant_id": 6221,
+    "slug": "pp-tes-17b-highland",
+    "name": "PP-TES 1.7B Highland",
+    "image_url": "https://www.audiotec-fischer.de/media/image/e8/37/6c/Match_PP-TES_1280x1280.png",
+    "price": 1190
+  },
+  {
+    "sku": "HELIX NEXT V TWO",
+    "catalogKey": "HELIX NEXT V TWO",
+    "id": 31805,
+    "variant_id": 4864,
+    "slug": "helix-next-v-two",
+    "name": "HELIX NEXT V TWO",
+    "image_url": "https://www.aigroup.se/assets/ProductCatalog/6/Product-5534/HELIX-NEXT-V-TWO-25-07-2026.jpg",
+    "price": 5490
+  },
+  {
+    "sku": "M145300",
+    "catalogKey": "M145300",
+    "id": 33224,
+    "variant_id": 6222,
+    "slug": "pp-tes-515-ryzen-premium-main",
+    "name": "PP-TES 5.15 Ryzen Premium Main",
+    "image_url": "https://www.audiotec-fischer.de/media/image/e8/37/6c/Match_PP-TES_1280x1280.png",
+    "price": 1490
+  },
+  {
+    "sku": "M145301",
+    "catalogKey": "M145301",
+    "id": 33225,
+    "variant_id": 6223,
+    "slug": "pp-tes-515-v-eighteen-extension",
+    "name": "PP-TES 5.15 V EIGHTEEN Extension",
+    "image_url": "https://www.audiotec-fischer.de/media/image/e8/37/6c/Match_PP-TES_1280x1280.png",
+    "price": 1490
   }
 ]
